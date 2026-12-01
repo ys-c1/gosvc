@@ -27,7 +27,9 @@ func (r *Router) Add(method, pattern string, h model.Handler) {
 	r.routes = append(r.routes, route{method: method, parts: parts, handler: h})
 }
 
-// Match 找到第一个匹配的路由，并回填路径变量。
+// Match 按路由注册顺序逐条比对，返回第一个匹配的路由并回填路径变量。
+// 先注册者优先：同一层级上先注册的参数段（:name）会遮蔽后注册的静态段，
+// 静态段要想生效必须注册在会与之同层冲突的参数段之前。
 func (r *Router) Match(method, path string) (model.Handler, map[string]string, bool) {
 	segs := strings.Split(strings.Trim(path, "/"), "/")
 	for _, rt := range r.routes {
