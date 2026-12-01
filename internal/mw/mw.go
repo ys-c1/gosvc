@@ -64,37 +64,75 @@ func TenantAuth(tokens map[string]string) model.Middleware {
 	}
 }
 
-// Bucket 是租户级令牌桶。
-type Bucket struct {
-	capacity float64
-	rate     float64
-	tokens   float64
-	last     time.Time
+// Limit 描述一个租户令牌桶：Rate 是每秒补充的令牌数，Burst 是桶容量。
+// 容量决定瞬时突发，速率决定持续吞吐；两者相互独立。
+type Limit struct {
+	Rate  float64
+	Burst float64
 }
 
-// RateLimit 按租户限速，超额返回 429。
+// DefaultBurstSeconds 是默认的“容量 = 速率 × 秒数”。
+const DefaultBurstSeconds = 5
+
+// Bucket 是租户级令牌桶。
+type Bucket struct {
+	limit  Limit
+	tokens float64
+	last   time.Time
+}
+
+// bucketEpsilon 吸收浮点累加漂移，避免恰好用完时被判为不足一枚。
+const bucketEpsilon = 1e-9
+
+// allow 按经过时间补充令牌后尝试取一枚；容量封顶在 Burst。
+func (b *Bucket) allow(now time.Time) bool {
+	if elapsed := now.Sub(b.last).Seconds(); elapsed > 0 {
+		b.tokens += elapsed * b.limit.Rate
+		if b.tokens > b.limit.Burst {
+			b.tokens = b.limit.Burst
+		}
+	}
+	b.last = now
+	if b.tokens >= 1-bucketEpsilon {
+		b.tokens--
+		return true
+	}
+	return false
+}
+
+// RateLimit 是固定参数的简单形式：容量取速率自身，便于独立使用。
 func RateLimit(perSec int) model.Middleware {
+	l := Limit{Rate: float64(perSec), Burst: float64(perSec)}
+	return RateLimitByTenant(func(string) Limit { return l }, nil)
+}
+
+// RateLimitByTenant 按租户取桶参数并限速，超额返回 429。
+// limitFor 在每次请求时调用，返回该租户的速率与容量；now 为 nil 时用 time.Now。
+// 中间件闭包持有桶表，必须只构造一次，否则桶状态会随请求重建。
+func RateLimitByTenant(limitFor func(tenant string) Limit, now func() time.Time) model.Middleware {
+	if now == nil {
+		now = time.Now
+	}
 	buckets := map[string]*Bucket{}
 	var mu sync.Mutex
 	return func(next model.Handler) model.Handler {
 		return func(c *model.Ctx) {
 			key := c.Req.Tenant
+			l := limitFor(key)
+			if l.Burst < 1 {
+				l.Burst = 1
+			}
+			if l.Rate < 0 {
+				l.Rate = 0
+			}
+			t := now()
 			mu.Lock()
 			b, ok := buckets[key]
 			if !ok {
-				b = &Bucket{capacity: float64(perSec), rate: float64(perSec), tokens: float64(perSec), last: time.Now()}
+				b = &Bucket{limit: l, tokens: l.Burst, last: t}
 				buckets[key] = b
 			}
-			now := time.Now()
-			b.tokens += now.Sub(b.last).Seconds() * b.rate
-			if b.tokens > b.capacity {
-				b.tokens = b.capacity
-			}
-			b.last = now
-			allowed := b.tokens >= 1
-			if allowed {
-				b.tokens--
-			}
+			allowed := b.allow(t)
 			mu.Unlock()
 			if !allowed {
 				c.Abort(429)
