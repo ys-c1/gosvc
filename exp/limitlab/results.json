@@ -1,0 +1,274 @@
+{
+  "generated_at": "2026-12-02T05:27:26+08:00",
+  "config": {
+    "bucket_cap": 1000,
+    "bucket_rate_per_sec": 10,
+    "client_rate_per_sec": 5,
+    "clients": {
+      "acme": 20,
+      "globex": 500
+    },
+    "measure_sec": 5,
+    "tenants": [
+      "acme",
+      "globex"
+    ],
+    "warmup_sec": 2
+  },
+  "prod_t_check": {
+    "scenario": "T",
+    "dim": "T",
+    "fingerprint_space": 0,
+    "requests": 13000,
+    "allowed": 100,
+    "throttled": 12900,
+    "cap_rejected": 0,
+    "buckets": -1,
+    "distinct_keys_attempted": -1,
+    "max_clients_per_bucket": 500,
+    "expected_squeeze_pct": 99.23076923076846,
+    "analytic_squeeze_pct": 99.61538461538461,
+    "measured_squeeze_pct": 99.23076923076923,
+    "tenants": [
+      {
+        "tenant": "acme",
+        "clients": 20,
+        "requests": 500,
+        "allowed": 50,
+        "throttled": 450,
+        "cap_rejected": 0,
+        "req_share_pct": 3.8461538461538463,
+        "allowed_share_pct": 50,
+        "share_deviation_pp": 46.15384615384615,
+        "squeeze_pct": 90
+      },
+      {
+        "tenant": "globex",
+        "clients": 500,
+        "requests": 12500,
+        "allowed": 50,
+        "throttled": 12450,
+        "cap_rejected": 0,
+        "req_share_pct": 96.15384615384616,
+        "allowed_share_pct": 50,
+        "share_deviation_pp": -46.15384615384616,
+        "squeeze_pct": 99.6
+      }
+    ],
+    "note": "生产 mw.RateLimit（中间件只构建一次），桶表不可观察",
+    "duration_ms": 7199
+  },
+  "results": [
+    {
+      "scenario": "T",
+      "dim": "T",
+      "fingerprint_space": 0,
+      "requests": 13000,
+      "allowed": 100,
+      "throttled": 12900,
+      "cap_rejected": 0,
+      "buckets": 2,
+      "distinct_keys_attempted": 2,
+      "max_clients_per_bucket": 500,
+      "expected_squeeze_pct": 99.23076923076846,
+      "analytic_squeeze_pct": 99.61538461538461,
+      "measured_squeeze_pct": 99.23076923076923,
+      "tenants": [
+        {
+          "tenant": "acme",
+          "clients": 20,
+          "requests": 500,
+          "allowed": 50,
+          "throttled": 450,
+          "cap_rejected": 0,
+          "req_share_pct": 3.8461538461538463,
+          "allowed_share_pct": 50,
+          "share_deviation_pp": 46.15384615384615,
+          "squeeze_pct": 90
+        },
+        {
+          "tenant": "globex",
+          "clients": 500,
+          "requests": 12500,
+          "allowed": 50,
+          "throttled": 12450,
+          "cap_rejected": 0,
+          "req_share_pct": 96.15384615384616,
+          "allowed_share_pct": 50,
+          "share_deviation_pp": -46.15384615384616,
+          "squeeze_pct": 99.6
+        }
+      ],
+      "duration_ms": 7200
+    },
+    {
+      "scenario": "T+F200",
+      "dim": "T+F",
+      "fingerprint_space": 200,
+      "requests": 13000,
+      "allowed": 8775,
+      "throttled": 4225,
+      "cap_rejected": 0,
+      "buckets": 204,
+      "distinct_keys_attempted": 204,
+      "max_clients_per_bucket": 9,
+      "expected_squeeze_pct": 32.499999999999936,
+      "analytic_squeeze_pct": 22.01402628576127,
+      "measured_squeeze_pct": 32.5,
+      "tenants": [
+        {
+          "tenant": "acme",
+          "clients": 20,
+          "requests": 500,
+          "allowed": 500,
+          "throttled": 0,
+          "cap_rejected": 0,
+          "req_share_pct": 3.8461538461538463,
+          "allowed_share_pct": 5.698005698005698,
+          "share_deviation_pp": 1.8518518518518516,
+          "squeeze_pct": 0
+        },
+        {
+          "tenant": "globex",
+          "clients": 500,
+          "requests": 12500,
+          "allowed": 8275,
+          "throttled": 4225,
+          "cap_rejected": 0,
+          "req_share_pct": 96.15384615384616,
+          "allowed_share_pct": 94.3019943019943,
+          "share_deviation_pp": -1.8518518518518619,
+          "squeeze_pct": 33.8
+        }
+      ],
+      "duration_ms": 7200
+    },
+    {
+      "scenario": "T+F2000",
+      "dim": "T+F",
+      "fingerprint_space": 2000,
+      "requests": 13000,
+      "allowed": 12875,
+      "throttled": 125,
+      "cap_rejected": 0,
+      "buckets": 463,
+      "distinct_keys_attempted": 463,
+      "max_clients_per_bucket": 3,
+      "expected_squeeze_pct": 0.9615384615384616,
+      "analytic_squeeze_pct": 0,
+      "measured_squeeze_pct": 0.9615384615384616,
+      "tenants": [
+        {
+          "tenant": "acme",
+          "clients": 20,
+          "requests": 500,
+          "allowed": 500,
+          "throttled": 0,
+          "cap_rejected": 0,
+          "req_share_pct": 3.8461538461538463,
+          "allowed_share_pct": 3.883495145631068,
+          "share_deviation_pp": 0.03734129947722176,
+          "squeeze_pct": 0
+        },
+        {
+          "tenant": "globex",
+          "clients": 500,
+          "requests": 12500,
+          "allowed": 12375,
+          "throttled": 125,
+          "cap_rejected": 0,
+          "req_share_pct": 96.15384615384616,
+          "allowed_share_pct": 96.11650485436893,
+          "share_deviation_pp": -0.03734129947723375,
+          "squeeze_pct": 1
+        }
+      ],
+      "duration_ms": 7199
+    },
+    {
+      "scenario": "T+S",
+      "dim": "T+S",
+      "fingerprint_space": 0,
+      "requests": 13000,
+      "allowed": 13000,
+      "throttled": 0,
+      "cap_rejected": 0,
+      "buckets": 520,
+      "distinct_keys_attempted": 520,
+      "max_clients_per_bucket": 1,
+      "expected_squeeze_pct": 0,
+      "analytic_squeeze_pct": 0,
+      "measured_squeeze_pct": 0,
+      "tenants": [
+        {
+          "tenant": "acme",
+          "clients": 20,
+          "requests": 500,
+          "allowed": 500,
+          "throttled": 0,
+          "cap_rejected": 0,
+          "req_share_pct": 3.8461538461538463,
+          "allowed_share_pct": 3.8461538461538463,
+          "share_deviation_pp": 0,
+          "squeeze_pct": 0
+        },
+        {
+          "tenant": "globex",
+          "clients": 500,
+          "requests": 12500,
+          "allowed": 12500,
+          "throttled": 0,
+          "cap_rejected": 0,
+          "req_share_pct": 96.15384615384616,
+          "allowed_share_pct": 96.15384615384616,
+          "share_deviation_pp": 0,
+          "squeeze_pct": 0
+        }
+      ],
+      "duration_ms": 7200
+    },
+    {
+      "scenario": "T+F2000 + 伪造轮换",
+      "dim": "T+F",
+      "fingerprint_space": 2000,
+      "requests": 22333,
+      "allowed": 14108,
+      "throttled": 137,
+      "cap_rejected": 8088,
+      "buckets": 1000,
+      "distinct_keys_attempted": 4000,
+      "max_clients_per_bucket": 0,
+      "expected_squeeze_pct": 0,
+      "analytic_squeeze_pct": 0,
+      "measured_squeeze_pct": 0,
+      "tenants": [
+        {
+          "tenant": "acme",
+          "clients": 20,
+          "requests": 5184,
+          "allowed": 1544,
+          "throttled": 0,
+          "cap_rejected": 3640,
+          "req_share_pct": 23.212286750548515,
+          "allowed_share_pct": 10.94414516586334,
+          "share_deviation_pp": -12.268141584685175,
+          "squeeze_pct": 70.21604938271605
+        },
+        {
+          "tenant": "globex",
+          "clients": 500,
+          "requests": 17149,
+          "allowed": 12564,
+          "throttled": 137,
+          "cap_rejected": 4448,
+          "req_share_pct": 76.78771324945149,
+          "allowed_share_pct": 89.05585483413665,
+          "share_deviation_pp": 12.268141584685168,
+          "squeeze_pct": 26.736252842731353
+        }
+      ],
+      "note": "每租户一个攻击客户端按请求轮换指纹；正常指纹取值空间 2000",
+      "duration_ms": 7200
+    }
+  ]
+}
