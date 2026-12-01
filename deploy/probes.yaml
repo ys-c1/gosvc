@@ -1,0 +1,77 @@
+# 存活与就绪探针分离的部署示例（对应 internal/health 的策略口径）。
+#
+# 关键原则：
+#   livenessProbe  只打 /livez —— 进程活着就 200，不查数据库等依赖；
+#                  连续失败的处置是重启容器，绝不能因为依赖抖动而杀进程。
+#   readinessProbe 打 /readyz —— 跑同一套依赖检查（超时 timeoutSeconds=2s）；
+#                  失败只把 Pod 从 Service 端点摘除，不重启。
+#
+# 周期选择由 T/P 决定允许同时不健康比例区间：
+#   T=2s, P=30s -> rho=0.0667 -> 区间 [6.7%, 13.3%]，配额 Q=floor(min(0.5,2rho)*N)
+#   T=2s, P=5s  -> rho=0.40   -> 区间 [40%, 50%]，抖动时误摘风险高（见 artifacts/PROBE-REPORT.md）
+# 本清单采用推荐的 P=30s（四组回放中 P>=20s 时 16s 抖动零误摘）。
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: gosvc
+  labels:
+    app: gosvc
+spec:
+  replicas: 24
+  selector:
+    matchLabels:
+      app: gosvc
+  template:
+    metadata:
+      labels:
+        app: gosvc
+    spec:
+      containers:
+        - name: gosvc
+          image: ys-c1/gosvc:latest
+          ports:
+            - name: http
+              containerPort: 8080
+          # 存活探针：进程级，不查依赖。阈值给宽，避免依赖抖动触发重启风暴。
+          livenessProbe:
+            httpGet:
+              path: /livez
+              port: http
+            periodSeconds: 10
+            timeoutSeconds: 2
+            failureThreshold: 3
+            initialDelaySeconds: 5
+          # 就绪探针：依赖检查（/readyz 内部 Aggregate，超时 2s）。
+          # P=30s 与 T=2s：rho=1/15，允许同时不健康区间 [1/15, 2/15]≈[6.7%,13.3%]。
+          # F=2：连续两次失败才摘流；16s 级抖动的检查窗口跨度 J+T=18s < P=30s，
+          # 单实例每周期至多一次失败，达不到 F=2，抖动不会误摘。
+          readinessProbe:
+            httpGet:
+              path: /readyz
+              port: http
+            periodSeconds: 30
+            timeoutSeconds: 2
+            failureThreshold: 2
+            successThreshold: 1
+            initialDelaySeconds: 3
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: "1"
+              memory: 512Mi
+---
+# 集群级比例保护（负载均衡/服务网格侧的摘除闸门语义）：
+# 单事件簇最多摘除 floor(min(0.5, F*T/P)*replicas) 个实例；
+# 超过配额的就绪失败候选保留端点并告警，防止共享依赖抖动时全体被摘、流量全掉。
+# 以 N=24、P=30s、F=2 为例：配额 Q=floor(2/15*24)=3（12.5%）。
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: gosvc-rolling
+spec:
+  minAvailable: "87%"   # 与就绪闸门上界 13.3% 对齐：任何时刻至少保留 87% 可服务
+  selector:
+    matchLabels:
+      app: gosvc

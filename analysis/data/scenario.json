@@ -1,0 +1,48 @@
+{
+  "scenario_id": "probe-fleet-jitter-20261202",
+  "title": "就绪探针周期 × 依赖抖动误摘：确定性四组回放场景",
+  "note": "题面未提供线上日志，本文件是为本次核对构造的确定性场景输入：舰队规模、探针策略、依赖故障时间线均为显式常量，引擎与独立 Python 复核脚本都只读取本文件与 release-records.json，不内置另一套数字。",
+  "clock": {
+    "horizon_ms": 560000,
+    "time_unit": "millisecond_since_scenario_start"
+  },
+  "fleet": {
+    "instances": 24,
+    "slot_id_pattern": "i-%02d",
+    "phase_stagger": "uniform",
+    "phase_rule": "phi_i_ms = floor(i * period_ms / N)，i=0..N-1；探针在 phi_i + k*period_ms 时刻发起",
+    "failure_threshold": 2,
+    "success_threshold": 1,
+    "hard_cap_ratio": 0.5,
+    "probe_result_model": "check 在 [issue_ms, issue_ms+timeout_ms) 窗口内与任一 dependency_events 坏区间相交即超时失败；warmup 窗口内的新实例检查直接失败"
+  },
+  "probe": {
+    "timeout_ms": 2000,
+    "periods_ms": [5000, 10000, 20000, 30000],
+    "group_ids": ["P5", "P10", "P20", "P30"]
+  },
+  "dependency_events": [
+    {
+      "id": "jitter-1",
+      "kind": "jitter",
+      "start_ms": 300000,
+      "end_ms": 316000,
+      "duration_ms": 16000,
+      "observed_latency_ms": 2500,
+      "description": "数据库响应抖动 16s，重叠到检查窗口的探针超过 2s 超时；属瞬态抖动，不是持续故障"
+    },
+    {
+      "id": "outage-1",
+      "kind": "outage",
+      "start_ms": 430000,
+      "end_ms": 500000,
+      "duration_ms": 70000,
+      "observed_latency_ms": 999999,
+      "description": "数据库完全不可用 70s；此期间的就绪摘流是正确处置，比例闸门只限制单簇摘除规模"
+    }
+  ],
+  "warmup": {
+    "dependency_init_after_born_ms": 8000,
+    "description": "新代实例进程启动后依赖连接初始化 8s，期间就绪检查失败；未转 Ready 前不进端点池"
+  }
+}
