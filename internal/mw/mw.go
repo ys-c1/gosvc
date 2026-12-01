@@ -54,11 +54,14 @@ func TenantAuth(tokens map[string]string) model.Middleware {
 		return func(c *model.Ctx) {
 			tenant, ok := tokens[c.Req.Token]
 			if !ok {
+				c.Set("auth", "invalid")
 				c.Abort(401)
 				return
 			}
 			c.Req.Tenant = tenant
 			c.Set("tenant", tenant)
+			c.Set("auth", "ok")
+			c.Set("tenant_source", "token")
 			next(c)
 		}
 	}
@@ -73,7 +76,16 @@ type Bucket struct {
 }
 
 // RateLimit 按租户限速，超额返回 429。
+//
+// 桶键是 c.Req.Tenant；若限流排在鉴权之前，所有请求的桶键都是空串，
+// 即全部租户共用一个匿名桶。限流器会把解析结果写入上下文键 limiter
+// （allow / deny）与 bucket_key，供审计记录。
 func RateLimit(perSec int) model.Middleware {
+	return RateLimitWithClock(perSec, time.Now)
+}
+
+// RateLimitWithClock 与 RateLimit 相同，但时间源可注入（实验里用虚拟时钟）。
+func RateLimitWithClock(perSec int, now func() time.Time) model.Middleware {
 	buckets := map[string]*Bucket{}
 	var mu sync.Mutex
 	return func(next model.Handler) model.Handler {
@@ -82,24 +94,31 @@ func RateLimit(perSec int) model.Middleware {
 			mu.Lock()
 			b, ok := buckets[key]
 			if !ok {
-				b = &Bucket{capacity: float64(perSec), rate: float64(perSec), tokens: float64(perSec), last: time.Now()}
+				b = &Bucket{capacity: float64(perSec), rate: float64(perSec), tokens: float64(perSec), last: now()}
 				buckets[key] = b
 			}
-			now := time.Now()
-			b.tokens += now.Sub(b.last).Seconds() * b.rate
+			at := now()
+			b.tokens += at.Sub(b.last).Seconds() * b.rate
 			if b.tokens > b.capacity {
 				b.tokens = b.capacity
 			}
-			b.last = now
+			b.last = at
 			allowed := b.tokens >= 1
 			if allowed {
 				b.tokens--
 			}
 			mu.Unlock()
+			bucketKey := key
+			if bucketKey == "" {
+				bucketKey = "anonymous"
+			}
+			c.Set("bucket_key", bucketKey)
 			if !allowed {
+				c.Set("limiter", "deny")
 				c.Abort(429)
 				return
 			}
+			c.Set("limiter", "allow")
 			next(c)
 		}
 	}
