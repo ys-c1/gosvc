@@ -6,7 +6,7 @@
 - `internal/model/` 请求、响应、上下文
 - `internal/router/` 方法+路径分发，支持 `:name`
 - `internal/mw/` 恢复、请求号、租户鉴权、令牌桶限流
-- `internal/idem/` 带 TTL 的幂等表
+- `internal/idem/` 带 TTL 的幂等表，支持对账追溯查询（存活时间区间见 `docs/idem-ttl.md`）
 - `internal/tx/` 顺序执行、逆序补偿
 - `internal/health/` 健康聚合与排空
 - `cmd/gosvc/` 命令行演示
