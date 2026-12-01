@@ -2,6 +2,7 @@
 package mw
 
 import (
+	"sort"
 	"strconv"
 	"sync"
 	"time"
@@ -72,18 +73,29 @@ type Bucket struct {
 	last     time.Time
 }
 
-// RateLimit 按租户限速，超额返回 429。
-func RateLimit(perSec int) model.Middleware {
-	buckets := map[string]*Bucket{}
-	var mu sync.Mutex
+// Limiter 是 RateLimit 的可观测形式：除中间件外还能读出桶表，
+// 用于验证限流键实际取到的值（生产路径行为与 RateLimit 完全一致）。
+type Limiter struct {
+	perSec int
+	mu     sync.Mutex
+	buckets map[string]*Bucket
+}
+
+// NewLimiter 建一个可观测限流器。
+func NewLimiter(perSec int) *Limiter {
+	return &Limiter{perSec: perSec, buckets: map[string]*Bucket{}}
+}
+
+// Middleware 返回限流中间件。
+func (l *Limiter) Middleware() model.Middleware {
 	return func(next model.Handler) model.Handler {
 		return func(c *model.Ctx) {
 			key := c.Req.Tenant
-			mu.Lock()
-			b, ok := buckets[key]
+			l.mu.Lock()
+			b, ok := l.buckets[key]
 			if !ok {
-				b = &Bucket{capacity: float64(perSec), rate: float64(perSec), tokens: float64(perSec), last: time.Now()}
-				buckets[key] = b
+				b = &Bucket{capacity: float64(l.perSec), rate: float64(l.perSec), tokens: float64(l.perSec), last: time.Now()}
+				l.buckets[key] = b
 			}
 			now := time.Now()
 			b.tokens += now.Sub(b.last).Seconds() * b.rate
@@ -95,7 +107,7 @@ func RateLimit(perSec int) model.Middleware {
 			if allowed {
 				b.tokens--
 			}
-			mu.Unlock()
+			l.mu.Unlock()
 			if !allowed {
 				c.Abort(429)
 				return
@@ -103,4 +115,29 @@ func RateLimit(perSec int) model.Middleware {
 			next(c)
 		}
 	}
+}
+
+// Buckets 返回当前桶表里的全部键（快照副本）。
+func (l *Limiter) Buckets() []string {
+	l.mu.Lock()
+	defer l.mu.Unlock()
+	keys := make([]string, 0, len(l.buckets))
+	for k := range l.buckets {
+		keys = append(keys, k)
+	}
+	sort.Strings(keys)
+	return keys
+}
+
+// HasBucket 报告指定键是否已建桶。
+func (l *Limiter) HasBucket(key string) bool {
+	l.mu.Lock()
+	defer l.mu.Unlock()
+	_, ok := l.buckets[key]
+	return ok
+}
+
+// RateLimit 按租户限速，超额返回 429。
+func RateLimit(perSec int) model.Middleware {
+	return NewLimiter(perSec).Middleware()
 }
