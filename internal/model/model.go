@@ -21,8 +21,9 @@ type Req struct {
 
 // Resp 是一次响应。
 type Resp struct {
-	Code int
-	Body []byte
+	Code    int
+	Body    []byte
+	Headers map[string]string
 }
 
 // Ctx 在中间件与处理器之间传递状态。

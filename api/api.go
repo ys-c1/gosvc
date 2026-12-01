@@ -23,8 +23,8 @@ type (
 
 // Options 是所有可调参数的唯一入口。
 type Options struct {
-	RatePerSec int           // 每租户每秒许可请求数，默认 10
-	IdemTTL    int           // 幂等键存活秒数，默认 60
+	RatePerSec int               // 每租户每秒许可请求数，默认 10
+	IdemTTL    int               // 幂等键存活秒数，默认 60
 	Tokens     map[string]string // token -> tenant
 }
 
@@ -74,14 +74,29 @@ func (a *App) Serve(req *Req) *Resp {
 		req.Vars[k] = v
 	}
 	c := model.NewCtx(req)
-	chain := mw.Chain(h,
-		mw.Recover(),
-		mw.RequestID(),
-		mw.TenantAuth(a.Opt.Tokens),
-		mw.RateLimit(a.Opt.RatePerSec),
-	)
+	// 探针端点（/healthz、/readyz）供编排器无凭证轮询，只过恢复与请求号，
+	// 不挂租户鉴权与限流；业务路由才走完整中间件链。
+	var chain model.Handler
+	if IsProbePath(req.Path) {
+		chain = mw.Chain(h,
+			mw.Recover(),
+			mw.RequestID(),
+		)
+	} else {
+		chain = mw.Chain(h,
+			mw.Recover(),
+			mw.RequestID(),
+			mw.TenantAuth(a.Opt.Tokens),
+			mw.RateLimit(a.Opt.RatePerSec),
+		)
+	}
 	chain(c)
 	return c.Resp
+}
+
+// IsProbePath 报告路径是否为健康/就绪探针端点。
+func IsProbePath(path string) bool {
+	return path == "/healthz" || path == "/readyz"
 }
 
 // ServeIdempotent 在 Serve 外面套一层幂等：同键只执行一次。
