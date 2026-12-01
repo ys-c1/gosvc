@@ -9,9 +9,12 @@
 - `internal/idem/` 带 TTL 的幂等表
 - `internal/tx/` 顺序执行、逆序补偿
 - `internal/health/` 健康聚合与排空
+- `internal/pool/` 连接池探活仿真（虚拟时钟 + 可重启的仿真数据库）
 - `cmd/gosvc/` 命令行演示
+- `cmd/poolexp/` 探活实验，报告写到 `artifacts/pool_report.md`
 
 ```
 make test
 go run ./cmd/gosvc demo
+go run ./cmd/poolexp
 ```
