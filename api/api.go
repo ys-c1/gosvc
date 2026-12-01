@@ -23,8 +23,8 @@ type (
 
 // Options 是所有可调参数的唯一入口。
 type Options struct {
-	RatePerSec int           // 每租户每秒许可请求数，默认 10
-	IdemTTL    int           // 幂等键存活秒数，默认 60
+	RatePerSec int               // 每租户每秒许可请求数，默认 10
+	IdemTTL    int               // 幂等键存活秒数，默认 60
 	Tokens     map[string]string // token -> tenant
 }
 
