@@ -23,14 +23,15 @@ type (
 
 // Options 是所有可调参数的唯一入口。
 type Options struct {
-	RatePerSec int           // 每租户每秒许可请求数，默认 10
-	IdemTTL    int           // 幂等键存活秒数，默认 60
-	Tokens     map[string]string // token -> tenant
+	RatePerSec     int               // 每租户每秒许可请求数，默认 10
+	IdemTTL        int               // 幂等“有结果”键存活秒数，默认 60
+	IdemPendingTTL int               // 幂等“占位”超时秒数，默认 2；超时占位视为认领者卡死并允许重领
+	Tokens         map[string]string // token -> tenant
 }
 
 // DefaultOptions 返回默认参数。
 func DefaultOptions() Options {
-	return Options{RatePerSec: 10, IdemTTL: 60, Tokens: map[string]string{"t-demo": "acme"}}
+	return Options{RatePerSec: 10, IdemTTL: 60, IdemPendingTTL: 2, Tokens: map[string]string{"t-demo": "acme"}}
 }
 
 func (o Options) validate() error {
@@ -39,6 +40,9 @@ func (o Options) validate() error {
 	}
 	if o.IdemTTL <= 0 {
 		return fmt.Errorf("%w: IdemTTL=%d", model.ErrBadRequest, o.IdemTTL)
+	}
+	if o.IdemPendingTTL <= 0 {
+		return fmt.Errorf("%w: IdemPendingTTL=%d", model.ErrBadRequest, o.IdemPendingTTL)
 	}
 	if len(o.Tokens) == 0 {
 		return fmt.Errorf("%w: Tokens 为空", model.ErrBadRequest)
@@ -58,7 +62,14 @@ func New(opt Options) (*App, error) {
 	if err := opt.validate(); err != nil {
 		return nil, err
 	}
-	return &App{Router: router.New(), Idem: idem.New(seconds(opt.IdemTTL)), Opt: opt}, nil
+	return &App{
+		Router: router.New(),
+		Idem: idem.NewConfig(idem.Config{
+			ResultTTL:  seconds(opt.IdemTTL),
+			PendingTTL: seconds(opt.IdemPendingTTL),
+		}),
+		Opt: opt,
+	}, nil
 }
 
 // Serve 跑一次请求：匹配路由、过中间件链、写回响应。
