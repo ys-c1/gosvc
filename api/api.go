@@ -23,8 +23,8 @@ type (
 
 // Options 是所有可调参数的唯一入口。
 type Options struct {
-	RatePerSec int           // 每租户每秒许可请求数，默认 10
-	IdemTTL    int           // 幂等键存活秒数，默认 60
+	RatePerSec int               // 每租户每秒许可请求数，默认 10
+	IdemTTL    int               // 幂等键存活秒数，默认 60
 	Tokens     map[string]string // token -> tenant
 }
 
@@ -85,6 +85,14 @@ func (a *App) Serve(req *Req) *Resp {
 }
 
 // ServeIdempotent 在 Serve 外面套一层幂等：同键只执行一次。
+//
+// 存进幂等表的是由 key 与请求字段（租户、方法、路径、请求体摘要）共同派生的
+// 实际键，调用方传入的裸键只是其中一段。因此同一 key 配不同请求体、路径、
+// 租户或方法时不会命中缓存，第二份参数会照常执行。
 func (a *App) ServeIdempotent(key string, req *Req) (*Resp, bool) {
-	return a.Idem.Do(key, func() *Resp { return a.Serve(req) })
+	// 租户由 token 决定，但 TenantAuth 要到 Serve 里才回填；先在键里解析出来。
+	// 未知 token 一律按空租户计——它在 Serve 里必然 401，与租户无关。
+	tenant, _ := a.Opt.Tokens[req.Token]
+	storeKey := idem.DeriveKey(key, tenant, req)
+	return a.Idem.Do(storeKey, func() *Resp { return a.Serve(req) })
 }
