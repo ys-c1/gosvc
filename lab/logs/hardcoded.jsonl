@@ -1,0 +1,568 @@
+{"t": 0, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 1, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 2, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 3, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 4, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 5, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 6, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 7, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 8, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 9, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 10, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 11, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 12, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 13, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 14, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 15, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 16, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 17, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 18, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 19, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 20, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 21, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 22, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 23, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 24, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 25, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 26, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 27, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 28, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 29, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 30, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 31, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 32, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 33, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 34, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 35, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 36, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 37, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 38, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 39, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 40, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 41, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 42, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 43, "run": "hardcoded", "event": "failover", "primary": "10.0.0.20", "detail": "主备切换，权威DNS同刻翻转；客户端写死IP，不查询DNS"}
+{"t": 43, "run": "hardcoded", "event": "pool_dead", "endpoint": "10.0.0.10", "detail": "主备切换，存量TCP连接黑洞"}
+{"t": 43, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 44, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 45, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 46, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 47, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 48, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 49, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 50, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 51, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 52, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 53, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 54, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 55, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 56, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 57, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 58, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 59, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 60, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 61, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 62, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 63, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 64, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 65, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 66, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 67, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 68, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 69, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 70, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 71, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 72, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 73, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 74, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 75, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 76, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 77, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 78, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 79, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 80, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 81, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 82, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 83, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 84, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 85, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 86, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 87, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 88, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 89, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 90, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 91, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 92, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 93, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 94, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 95, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 96, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 97, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 98, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 99, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 100, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 101, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 102, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 103, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 104, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 105, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 106, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 107, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 108, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 109, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 110, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 111, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 112, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 113, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 114, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 115, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 116, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 117, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 118, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 119, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 120, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 121, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 122, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 123, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 124, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 125, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 126, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 127, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 128, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 129, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 130, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 131, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 132, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 133, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 134, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 135, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 136, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 137, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 138, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 139, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 140, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 141, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 142, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 143, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 144, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 145, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 146, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 147, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 148, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 149, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 150, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 151, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 152, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 153, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 154, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 155, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 156, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 157, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 158, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 159, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 160, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 161, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 162, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 163, "run": "hardcoded", "event": "config_change", "new_ip": "10.0.0.20", "detail": "人工修改配置并重启进程，连接池重建"}
+{"t": 163, "run": "hardcoded", "event": "config_latency", "failover_at": 43, "latency_s": 120, "detail": "本次中断时长 == 配置生效延迟 L"}
+{"t": 163, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 164, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 165, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 166, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 167, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 168, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 169, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 170, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 171, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 172, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 173, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 174, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 175, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 176, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 177, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 178, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 179, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 180, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 181, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 182, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 183, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 184, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 185, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 186, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 187, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 188, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 189, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 190, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 191, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 192, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 193, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 194, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 195, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 196, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 197, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 198, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 199, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 200, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 201, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 202, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 203, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 204, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 205, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 206, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 207, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 208, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 209, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 210, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 211, "run": "hardcoded", "event": "failover", "primary": "10.0.0.10", "detail": "主备切换，权威DNS同刻翻转；客户端写死IP，不查询DNS"}
+{"t": 211, "run": "hardcoded", "event": "pool_dead", "endpoint": "10.0.0.20", "detail": "主备切换，存量TCP连接黑洞"}
+{"t": 211, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 212, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 213, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 214, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 215, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 216, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 217, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 218, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 219, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 220, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 221, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 222, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 223, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 224, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 225, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 226, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 227, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 228, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 229, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 230, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 231, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 232, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 233, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 234, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 235, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 236, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 237, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 238, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 239, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 240, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 241, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 242, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 243, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 244, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 245, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 246, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 247, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 248, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 249, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 250, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 251, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 252, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 253, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 254, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 255, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 256, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 257, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 258, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 259, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 260, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 261, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 262, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 263, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 264, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 265, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 266, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 267, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 268, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 269, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 270, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 271, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 272, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 273, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 274, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 275, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 276, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 277, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 278, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 279, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 280, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 281, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 282, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 283, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 284, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 285, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 286, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 287, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 288, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 289, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 290, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 291, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 292, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 293, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 294, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 295, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 296, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 297, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 298, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 299, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 300, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 301, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 302, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 303, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 304, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 305, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 306, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 307, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 308, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 309, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 310, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 311, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 312, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 313, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 314, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 315, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 316, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 317, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 318, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 319, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 320, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 321, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 322, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 323, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 324, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 325, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 326, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 327, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 328, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 329, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 330, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 331, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 332, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 333, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 334, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 335, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 336, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 337, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 338, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 339, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 340, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 341, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 342, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 343, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 344, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 345, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 346, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 347, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 348, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 349, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 350, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 351, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 352, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 353, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 354, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 355, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 356, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 357, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 358, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 359, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 360, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 361, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 362, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 363, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 364, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 365, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 366, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 367, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 368, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 369, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 370, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 371, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 372, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 373, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 374, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 375, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 376, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 377, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 378, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 379, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 380, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 381, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 382, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 383, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 384, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 385, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 386, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 387, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 388, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 389, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 390, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 391, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 392, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 393, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 394, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 395, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 396, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 397, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 398, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 399, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 400, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 401, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 402, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 403, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 404, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 405, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 406, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 407, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 408, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 409, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 410, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 411, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 412, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 413, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 414, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 415, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 416, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 417, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 418, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 419, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 420, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 421, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 422, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 423, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 424, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 425, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 426, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 427, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 428, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 429, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 430, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 431, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 432, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 433, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 434, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 435, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 436, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 437, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 438, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 439, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 440, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 441, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 442, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 443, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 444, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 445, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 446, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 447, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 448, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 449, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 450, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 451, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 452, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 453, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 454, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 455, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 456, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 457, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 458, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 459, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 460, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 461, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 462, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 463, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 464, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 465, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 466, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 467, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 468, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 469, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 470, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 471, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 472, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 473, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 474, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 475, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 476, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 477, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 478, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 479, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 480, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 481, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 482, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 483, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 484, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 485, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 486, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 487, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 488, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 489, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 490, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 491, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 492, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 493, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 494, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 495, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 496, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 497, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 498, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 499, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 500, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 501, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 502, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 503, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 504, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 505, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 506, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 507, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 508, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 509, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 510, "run": "hardcoded", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 511, "run": "hardcoded", "event": "config_change", "new_ip": "10.0.0.10", "detail": "人工修改配置并重启进程，连接池重建"}
+{"t": 511, "run": "hardcoded", "event": "config_latency", "failover_at": 211, "latency_s": 300, "detail": "本次中断时长 == 配置生效延迟 L"}
+{"t": 511, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 512, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 513, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 514, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 515, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 516, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 517, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 518, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 519, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 520, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 521, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 522, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 523, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 524, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 525, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 526, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 527, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 528, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 529, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 530, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 531, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 532, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 533, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 534, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 535, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 536, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 537, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 538, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 539, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 540, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 541, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 542, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 543, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 544, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 545, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 546, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 547, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 548, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 549, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 550, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 551, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 552, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 553, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 554, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 555, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 556, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 557, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 558, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 559, "run": "hardcoded", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}

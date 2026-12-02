@@ -1,0 +1,185 @@
+{"t": 0, "run": "domain_ttl5", "event": "cache_empty", "trigger": "E3", "detail": "冷启动/缓存为空，首次解析"}
+{"t": 0, "run": "domain_ttl5", "event": "dns_query", "trigger": "E3", "answer": "10.0.0.10", "ttl": 5, "expiry": 5, "detail": "冷启动/缓存为空，首次解析"}
+{"t": 0, "run": "domain_ttl5", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 1, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 2, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 3, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 4, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 5, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 10, "detail": "TTL到期后台刷新解析"}
+{"t": 5, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 6, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 7, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 8, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 9, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 10, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 15, "detail": "TTL到期后台刷新解析"}
+{"t": 10, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 11, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 12, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 13, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 14, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 15, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 20, "detail": "TTL到期后台刷新解析"}
+{"t": 15, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 16, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 17, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 18, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 19, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 20, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 25, "detail": "TTL到期后台刷新解析"}
+{"t": 20, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 21, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 22, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 23, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 24, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 25, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 30, "detail": "TTL到期后台刷新解析"}
+{"t": 25, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 26, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 27, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 28, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 29, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 30, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 35, "detail": "TTL到期后台刷新解析"}
+{"t": 30, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 31, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 32, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 33, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 34, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 35, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 40, "detail": "TTL到期后台刷新解析"}
+{"t": 35, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 36, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 37, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 38, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 39, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 40, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 45, "detail": "TTL到期后台刷新解析"}
+{"t": 40, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 41, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 42, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 43, "run": "domain_ttl5", "event": "failover", "primary": "10.0.0.20", "detail": "主备切换，权威DNS同刻翻转"}
+{"t": 43, "run": "domain_ttl5", "event": "pool_dead", "endpoint": "10.0.0.10", "detail": "主备切换，存量TCP连接黑洞"}
+{"t": 43, "run": "domain_ttl5", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 44, "run": "domain_ttl5", "event": "dial_fail", "target": "10.0.0.10", "primary": "10.0.0.20", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 45, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 50, "detail": "TTL到期后台刷新解析"}
+{"t": 45, "run": "domain_ttl5", "event": "dial_ok", "target": "10.0.0.20", "primary": "10.0.0.20"}
+{"t": 46, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 47, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 48, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 49, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 50, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 55, "detail": "TTL到期后台刷新解析"}
+{"t": 50, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 51, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 52, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 53, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 54, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 55, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 60, "detail": "TTL到期后台刷新解析"}
+{"t": 55, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 56, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 57, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 58, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 59, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 60, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 65, "detail": "TTL到期后台刷新解析"}
+{"t": 60, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 61, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 62, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 63, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 64, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 65, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 70, "detail": "TTL到期后台刷新解析"}
+{"t": 65, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 66, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 67, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 68, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 69, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 70, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 75, "detail": "TTL到期后台刷新解析"}
+{"t": 70, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 71, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 72, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 73, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 74, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 75, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 80, "detail": "TTL到期后台刷新解析"}
+{"t": 75, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 76, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 77, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 78, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 79, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 80, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 85, "detail": "TTL到期后台刷新解析"}
+{"t": 80, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 81, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 82, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 83, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 84, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 85, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 90, "detail": "TTL到期后台刷新解析"}
+{"t": 85, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 86, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 87, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 88, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 89, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 90, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 95, "detail": "TTL到期后台刷新解析"}
+{"t": 90, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 91, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 92, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 93, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 94, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 95, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 100, "detail": "TTL到期后台刷新解析"}
+{"t": 95, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 96, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 97, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 98, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 99, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 100, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 105, "detail": "TTL到期后台刷新解析"}
+{"t": 100, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 101, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 102, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 103, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 104, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 105, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 110, "detail": "TTL到期后台刷新解析"}
+{"t": 105, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 106, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 107, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 108, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 109, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 110, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 115, "detail": "TTL到期后台刷新解析"}
+{"t": 110, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 111, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 112, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 113, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 114, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 115, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 120, "detail": "TTL到期后台刷新解析"}
+{"t": 115, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 116, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 117, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 118, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 119, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 120, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 125, "detail": "TTL到期后台刷新解析"}
+{"t": 120, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 121, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 122, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 123, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 124, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 125, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.20", "ttl": 5, "expiry": 130, "detail": "TTL到期后台刷新解析"}
+{"t": 125, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 126, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.20"}
+{"t": 127, "run": "domain_ttl5", "event": "failover", "primary": "10.0.0.10", "detail": "主备切换，权威DNS同刻翻转"}
+{"t": 127, "run": "domain_ttl5", "event": "pool_dead", "endpoint": "10.0.0.20", "detail": "主备切换，存量TCP连接黑洞"}
+{"t": 127, "run": "domain_ttl5", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 128, "run": "domain_ttl5", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 129, "run": "domain_ttl5", "event": "dial_fail", "target": "10.0.0.20", "primary": "10.0.0.10", "timeout_s": 3, "detail": "TCP无响应，拨号超时"}
+{"t": 130, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 135, "detail": "TTL到期后台刷新解析"}
+{"t": 130, "run": "domain_ttl5", "event": "dial_ok", "target": "10.0.0.10", "primary": "10.0.0.10"}
+{"t": 131, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 132, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 133, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 134, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 135, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 140, "detail": "TTL到期后台刷新解析"}
+{"t": 135, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 136, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 137, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 138, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 139, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 140, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 145, "detail": "TTL到期后台刷新解析"}
+{"t": 140, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 141, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 142, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 143, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 144, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 145, "run": "domain_ttl5", "event": "dns_query", "trigger": "E5", "answer": "10.0.0.10", "ttl": 5, "expiry": 150, "detail": "TTL到期后台刷新解析"}
+{"t": 145, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 146, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 147, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 148, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}
+{"t": 149, "run": "domain_ttl5", "event": "pool_reuse", "endpoint": "10.0.0.10"}

@@ -1,0 +1,14 @@
+run,ttl_s,failover,failover_at,stale_window_s,failures,expected_failures,window_share_of_ttl_pct,deviation_vs_ttl_half_pct,active_triggers
+hardcoded,-,1,43,120,120,120,-,-,（无：从不查询DNS）
+hardcoded,-,2,211,300,300,300,-,-,（无：从不查询DNS）
+domain_ttl5,5,1,43,2,2,2,40.0,-20.0,"E3,E5"
+domain_ttl5,5,2,127,3,3,3,60.0,+20.0,"E3,E5"
+domain_ttl30,30,1,211,29,29,29,96.7,+93.3,"E3,E5"
+domain_ttl30,30,2,397,23,23,23,76.7,+53.3,"E3,E5"
+domain_ttl300,300,1,503,97,97,97,32.3,-35.3,"E3,E5"
+domain_ttl300,300,2,811,89,89,89,29.7,-40.7,"E3,E5"
+domain_ttl600,600,1,1011,189,189,189,31.5,-37.0,"E3,E5"
+domain_ttl600,600,2,1368,432,432,432,72.0,+44.0,"E3,E5"
+domain_ttl600_hardened,600,1,1011,3,3,3,0.50,-,"E1,E2,E3,E4,E5"
+domain_ttl600_hardened,600,2,1368,2,2,2,0.33,-,"E1,E2,E3,E4,E5"
+domain_e4_micro,600,1,100,3,3,3,0.50,-,"E4（D=8s,K=3，关闭健康检查，E4先于E1）"
