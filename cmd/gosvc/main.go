@@ -10,9 +10,26 @@ import (
 
 func main() {
 	if len(os.Args) < 2 {
-		fmt.Fprintln(os.Stderr, "usage: gosvc demo")
+		fmt.Fprintln(os.Stderr, "usage: gosvc demo|dbexp")
 		os.Exit(2)
 	}
+	var err error
+	switch os.Args[1] {
+	case "demo":
+		demo()
+	case "dbexp":
+		err = dbexp()
+	default:
+		fmt.Fprintln(os.Stderr, "usage: gosvc demo|dbexp")
+		os.Exit(2)
+	}
+	if err != nil {
+		fmt.Fprintln(os.Stderr, "failed:", err)
+		os.Exit(1)
+	}
+}
+
+func demo() {
 	app, err := api.New(api.DefaultOptions())
 	if err != nil {
 		fmt.Fprintln(os.Stderr, "init failed:", err)

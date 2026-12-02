@@ -9,9 +9,14 @@
 - `internal/idem/` 带 TTL 的幂等表
 - `internal/tx/` 顺序执行、逆序补偿
 - `internal/health/` 健康聚合与排空
+- `internal/dbsim/` 主备连接池与查询路由仿真（读写分离实验）
 - `cmd/gosvc/` 命令行演示
 
 ```
 make test
 go run ./cmd/gosvc demo
+go run ./cmd/gosvc dbexp   # 读写分离实验：四组报表并发 × 分离前/后
+python3 scripts/build_report.py   # 由实验 CSV 生成监控曲线 report.html
 ```
+
+实验产物在 `artifacts/dbexp/`：监控曲线 CSV、汇总表 summary.csv、分析 summary.md、曲线报告 report.html。
