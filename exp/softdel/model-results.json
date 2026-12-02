@@ -1,0 +1,1045 @@
+{
+  "tenant": "acme",
+  "names": [
+    "春季限定礼盒",
+    "经典帆布托特包",
+    "城市通勤双肩包",
+    "户外折叠水壶",
+    "家居香薰套装",
+    "轻量跑步鞋"
+  ],
+  "history_retention": 1,
+  "foldable_fields": [
+    "tenant",
+    "del_flag",
+    "deleted_at",
+    "row_id"
+  ],
+  "combinations": [
+    {
+      "fields": [],
+      "key": "UNIQUE(name)",
+      "verdict": "键中没有删除标记，软删行仍占用名字"
+    },
+    {
+      "fields": [
+        "tenant"
+      ],
+      "key": "UNIQUE(name, tenant)",
+      "verdict": "键中没有删除标记，软删行仍占用名字"
+    },
+    {
+      "fields": [
+        "del_flag"
+      ],
+      "key": "UNIQUE(name, del_flag)",
+      "verdict": "可用"
+    },
+    {
+      "fields": [
+        "tenant",
+        "del_flag"
+      ],
+      "key": "UNIQUE(name, tenant, del_flag)",
+      "verdict": "可用"
+    },
+    {
+      "fields": [
+        "deleted_at"
+      ],
+      "key": "UNIQUE(name, deleted_at)",
+      "verdict": "删除时间戳为 NULL 时活行互不冲突，活行唯一性丢失"
+    },
+    {
+      "fields": [
+        "tenant",
+        "deleted_at"
+      ],
+      "key": "UNIQUE(name, tenant, deleted_at)",
+      "verdict": "删除时间戳为 NULL 时活行互不冲突，活行唯一性丢失"
+    },
+    {
+      "fields": [
+        "del_flag",
+        "deleted_at"
+      ],
+      "key": "UNIQUE(name, del_flag, deleted_at)",
+      "verdict": "删除时间戳为 NULL 时活行互不冲突，活行唯一性丢失"
+    },
+    {
+      "fields": [
+        "tenant",
+        "del_flag",
+        "deleted_at"
+      ],
+      "key": "UNIQUE(name, tenant, del_flag, deleted_at)",
+      "verdict": "删除时间戳为 NULL 时活行互不冲突，活行唯一性丢失"
+    },
+    {
+      "fields": [
+        "row_id"
+      ],
+      "key": "UNIQUE(name, row_id)",
+      "verdict": "行号并入键后任意两行都不同，唯一约束失效"
+    },
+    {
+      "fields": [
+        "tenant",
+        "row_id"
+      ],
+      "key": "UNIQUE(name, tenant, row_id)",
+      "verdict": "行号并入键后任意两行都不同，唯一约束失效"
+    },
+    {
+      "fields": [
+        "del_flag",
+        "row_id"
+      ],
+      "key": "UNIQUE(name, del_flag, row_id)",
+      "verdict": "行号并入键后任意两行都不同，唯一约束失效"
+    },
+    {
+      "fields": [
+        "tenant",
+        "del_flag",
+        "row_id"
+      ],
+      "key": "UNIQUE(name, tenant, del_flag, row_id)",
+      "verdict": "行号并入键后任意两行都不同，唯一约束失效"
+    },
+    {
+      "fields": [
+        "deleted_at",
+        "row_id"
+      ],
+      "key": "UNIQUE(name, deleted_at, row_id)",
+      "verdict": "行号并入键后任意两行都不同，唯一约束失效"
+    },
+    {
+      "fields": [
+        "tenant",
+        "deleted_at",
+        "row_id"
+      ],
+      "key": "UNIQUE(name, tenant, deleted_at, row_id)",
+      "verdict": "行号并入键后任意两行都不同，唯一约束失效"
+    },
+    {
+      "fields": [
+        "del_flag",
+        "deleted_at",
+        "row_id"
+      ],
+      "key": "UNIQUE(name, del_flag, deleted_at, row_id)",
+      "verdict": "行号并入键后任意两行都不同，唯一约束失效"
+    },
+    {
+      "fields": [
+        "tenant",
+        "del_flag",
+        "deleted_at",
+        "row_id"
+      ],
+      "key": "UNIQUE(name, tenant, del_flag, deleted_at, row_id)",
+      "verdict": "行号并入键后任意两行都不同，唯一约束失效"
+    }
+  ],
+  "viable_combination_count": 2,
+  "groups": [
+    {
+      "group": "G1/UNIQUE(name)/k=3",
+      "scheme": "UNIQUE(name)",
+      "creates_per_name": 3,
+      "history_retention": 1,
+      "names": [
+        "春季限定礼盒",
+        "经典帆布托特包",
+        "城市通勤双肩包",
+        "户外折叠水壶",
+        "家居香薰套装",
+        "轻量跑步鞋"
+      ],
+      "create_attempts": 18,
+      "create_conflicts": 12,
+      "delete_attempts": 6,
+      "delete_conflicts": 0,
+      "conflict_rate_pct": 66.66666666666667,
+      "log_expected_pct": 0,
+      "deviation_pp": 66.66666666666667,
+      "per_name": [
+        {
+          "name": "春季限定礼盒",
+          "create_attempts": 3,
+          "create_conflicts": 2,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 66.66666666666667,
+          "log_expected_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "经典帆布托特包",
+          "create_attempts": 3,
+          "create_conflicts": 2,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 66.66666666666667,
+          "log_expected_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "城市通勤双肩包",
+          "create_attempts": 3,
+          "create_conflicts": 2,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 66.66666666666667,
+          "log_expected_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "户外折叠水壶",
+          "create_attempts": 3,
+          "create_conflicts": 2,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 66.66666666666667,
+          "log_expected_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "家居香薰套装",
+          "create_attempts": 3,
+          "create_conflicts": 2,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 66.66666666666667,
+          "log_expected_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "轻量跑步鞋",
+          "create_attempts": 3,
+          "create_conflicts": 2,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 66.66666666666667,
+          "log_expected_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "live_rows": 0,
+          "history_rows": 1
+        }
+      ],
+      "deviating": [
+        {
+          "name": "春季限定礼盒",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 66.66666666666667,
+          "log_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "note": "软删行仍在键上：2 次重建全部被拒"
+        },
+        {
+          "name": "经典帆布托特包",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 66.66666666666667,
+          "log_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "note": "软删行仍在键上：2 次重建全部被拒"
+        },
+        {
+          "name": "城市通勤双肩包",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 66.66666666666667,
+          "log_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "note": "软删行仍在键上：2 次重建全部被拒"
+        },
+        {
+          "name": "户外折叠水壶",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 66.66666666666667,
+          "log_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "note": "软删行仍在键上：2 次重建全部被拒"
+        },
+        {
+          "name": "家居香薰套装",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 66.66666666666667,
+          "log_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "note": "软删行仍在键上：2 次重建全部被拒"
+        },
+        {
+          "name": "轻量跑步鞋",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 66.66666666666667,
+          "log_pct": 0,
+          "deviation_pp": 66.66666666666667,
+          "note": "软删行仍在键上：2 次重建全部被拒"
+        }
+      ]
+    },
+    {
+      "group": "G2/UNIQUE(name)/k=10",
+      "scheme": "UNIQUE(name)",
+      "creates_per_name": 10,
+      "history_retention": 1,
+      "names": [
+        "春季限定礼盒",
+        "经典帆布托特包",
+        "城市通勤双肩包",
+        "户外折叠水壶",
+        "家居香薰套装",
+        "轻量跑步鞋"
+      ],
+      "create_attempts": 60,
+      "create_conflicts": 54,
+      "delete_attempts": 6,
+      "delete_conflicts": 0,
+      "conflict_rate_pct": 90,
+      "log_expected_pct": 0,
+      "deviation_pp": 90,
+      "per_name": [
+        {
+          "name": "春季限定礼盒",
+          "create_attempts": 10,
+          "create_conflicts": 9,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 90,
+          "log_expected_pct": 0,
+          "deviation_pp": 90,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "经典帆布托特包",
+          "create_attempts": 10,
+          "create_conflicts": 9,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 90,
+          "log_expected_pct": 0,
+          "deviation_pp": 90,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "城市通勤双肩包",
+          "create_attempts": 10,
+          "create_conflicts": 9,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 90,
+          "log_expected_pct": 0,
+          "deviation_pp": 90,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "户外折叠水壶",
+          "create_attempts": 10,
+          "create_conflicts": 9,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 90,
+          "log_expected_pct": 0,
+          "deviation_pp": 90,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "家居香薰套装",
+          "create_attempts": 10,
+          "create_conflicts": 9,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 90,
+          "log_expected_pct": 0,
+          "deviation_pp": 90,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "轻量跑步鞋",
+          "create_attempts": 10,
+          "create_conflicts": 9,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 90,
+          "log_expected_pct": 0,
+          "deviation_pp": 90,
+          "live_rows": 0,
+          "history_rows": 1
+        }
+      ],
+      "deviating": [
+        {
+          "name": "春季限定礼盒",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 90,
+          "log_pct": 0,
+          "deviation_pp": 90,
+          "note": "软删行仍在键上：9 次重建全部被拒"
+        },
+        {
+          "name": "经典帆布托特包",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 90,
+          "log_pct": 0,
+          "deviation_pp": 90,
+          "note": "软删行仍在键上：9 次重建全部被拒"
+        },
+        {
+          "name": "城市通勤双肩包",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 90,
+          "log_pct": 0,
+          "deviation_pp": 90,
+          "note": "软删行仍在键上：9 次重建全部被拒"
+        },
+        {
+          "name": "户外折叠水壶",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 90,
+          "log_pct": 0,
+          "deviation_pp": 90,
+          "note": "软删行仍在键上：9 次重建全部被拒"
+        },
+        {
+          "name": "家居香薰套装",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 90,
+          "log_pct": 0,
+          "deviation_pp": 90,
+          "note": "软删行仍在键上：9 次重建全部被拒"
+        },
+        {
+          "name": "轻量跑步鞋",
+          "scheme": "UNIQUE(name)",
+          "measured_pct": 90,
+          "log_pct": 0,
+          "deviation_pp": 90,
+          "note": "软删行仍在键上：9 次重建全部被拒"
+        }
+      ]
+    },
+    {
+      "group": "G3/UNIQUE(name,del_flag)/k=3",
+      "scheme": "UNIQUE(name, del_flag)",
+      "creates_per_name": 3,
+      "history_retention": 1,
+      "names": [
+        "春季限定礼盒",
+        "经典帆布托特包",
+        "城市通勤双肩包",
+        "户外折叠水壶",
+        "家居香薰套装",
+        "轻量跑步鞋"
+      ],
+      "create_attempts": 18,
+      "create_conflicts": 0,
+      "delete_attempts": 18,
+      "delete_conflicts": 0,
+      "conflict_rate_pct": 0,
+      "log_expected_pct": 0,
+      "deviation_pp": 0,
+      "per_name": [
+        {
+          "name": "春季限定礼盒",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "经典帆布托特包",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "城市通勤双肩包",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "户外折叠水壶",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "家居香薰套装",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "轻量跑步鞋",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        }
+      ]
+    },
+    {
+      "group": "G4/UNIQUE(name,del_flag)/k=10",
+      "scheme": "UNIQUE(name, del_flag)",
+      "creates_per_name": 10,
+      "history_retention": 1,
+      "names": [
+        "春季限定礼盒",
+        "经典帆布托特包",
+        "城市通勤双肩包",
+        "户外折叠水壶",
+        "家居香薰套装",
+        "轻量跑步鞋"
+      ],
+      "create_attempts": 60,
+      "create_conflicts": 0,
+      "delete_attempts": 60,
+      "delete_conflicts": 0,
+      "conflict_rate_pct": 0,
+      "log_expected_pct": 0,
+      "deviation_pp": 0,
+      "per_name": [
+        {
+          "name": "春季限定礼盒",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "经典帆布托特包",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "城市通勤双肩包",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "户外折叠水壶",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "家居香薰套装",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "轻量跑步鞋",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        }
+      ]
+    },
+    {
+      "group": "G5/UNIQUE(name,deleted_at)/k=3",
+      "scheme": "UNIQUE(name, deleted_at)",
+      "creates_per_name": 3,
+      "history_retention": 1,
+      "names": [
+        "春季限定礼盒",
+        "经典帆布托特包",
+        "城市通勤双肩包",
+        "户外折叠水壶",
+        "家居香薰套装",
+        "轻量跑步鞋"
+      ],
+      "create_attempts": 18,
+      "create_conflicts": 0,
+      "delete_attempts": 18,
+      "delete_conflicts": 0,
+      "conflict_rate_pct": 0,
+      "log_expected_pct": 0,
+      "deviation_pp": 0,
+      "per_name": [
+        {
+          "name": "春季限定礼盒",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "经典帆布托特包",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "城市通勤双肩包",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "户外折叠水壶",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "家居香薰套装",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "轻量跑步鞋",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        }
+      ]
+    },
+    {
+      "group": "G6/UNIQUE(name,deleted_at)/k=10",
+      "scheme": "UNIQUE(name, deleted_at)",
+      "creates_per_name": 10,
+      "history_retention": 1,
+      "names": [
+        "春季限定礼盒",
+        "经典帆布托特包",
+        "城市通勤双肩包",
+        "户外折叠水壶",
+        "家居香薰套装",
+        "轻量跑步鞋"
+      ],
+      "create_attempts": 60,
+      "create_conflicts": 0,
+      "delete_attempts": 60,
+      "delete_conflicts": 0,
+      "conflict_rate_pct": 0,
+      "log_expected_pct": 0,
+      "deviation_pp": 0,
+      "per_name": [
+        {
+          "name": "春季限定礼盒",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "经典帆布托特包",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "城市通勤双肩包",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "户外折叠水壶",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "家居香薰套装",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "轻量跑步鞋",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        }
+      ]
+    },
+    {
+      "group": "G7/UNIQUE(name) WHERE deleted_at IS NULL/k=3",
+      "scheme": "UNIQUE(name) WHERE deleted_at IS NULL",
+      "creates_per_name": 3,
+      "history_retention": 1,
+      "names": [
+        "春季限定礼盒",
+        "经典帆布托特包",
+        "城市通勤双肩包",
+        "户外折叠水壶",
+        "家居香薰套装",
+        "轻量跑步鞋"
+      ],
+      "create_attempts": 18,
+      "create_conflicts": 0,
+      "delete_attempts": 18,
+      "delete_conflicts": 0,
+      "conflict_rate_pct": 0,
+      "log_expected_pct": 0,
+      "deviation_pp": 0,
+      "per_name": [
+        {
+          "name": "春季限定礼盒",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "经典帆布托特包",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "城市通勤双肩包",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "户外折叠水壶",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "家居香薰套装",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "轻量跑步鞋",
+          "create_attempts": 3,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        }
+      ]
+    },
+    {
+      "group": "G8/UNIQUE(name) WHERE deleted_at IS NULL/k=10",
+      "scheme": "UNIQUE(name) WHERE deleted_at IS NULL",
+      "creates_per_name": 10,
+      "history_retention": 1,
+      "names": [
+        "春季限定礼盒",
+        "经典帆布托特包",
+        "城市通勤双肩包",
+        "户外折叠水壶",
+        "家居香薰套装",
+        "轻量跑步鞋"
+      ],
+      "create_attempts": 60,
+      "create_conflicts": 0,
+      "delete_attempts": 60,
+      "delete_conflicts": 0,
+      "conflict_rate_pct": 0,
+      "log_expected_pct": 0,
+      "deviation_pp": 0,
+      "per_name": [
+        {
+          "name": "春季限定礼盒",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "经典帆布托特包",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "城市通勤双肩包",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "户外折叠水壶",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "家居香薰套装",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        },
+        {
+          "name": "轻量跑步鞋",
+          "create_attempts": 10,
+          "create_conflicts": 0,
+          "delete_conflicts": 0,
+          "conflict_rate_pct": 0,
+          "log_expected_pct": 0,
+          "deviation_pp": 0,
+          "live_rows": 0,
+          "history_rows": 1
+        }
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "scheme": "UNIQUE(name)",
+      "live_rows_after_two_creates": 1,
+      "history_rows_at_retention_2": 1,
+      "delete_conflicts_at_retention_2": 0
+    },
+    {
+      "scheme": "UNIQUE(name, deleted_at)",
+      "live_rows_after_two_creates": 2,
+      "history_rows_at_retention_2": 2,
+      "delete_conflicts_at_retention_2": 0
+    },
+    {
+      "scheme": "UNIQUE(name, del_flag)",
+      "live_rows_after_two_creates": 1,
+      "history_rows_at_retention_2": 1,
+      "delete_conflicts_at_retention_2": 1
+    },
+    {
+      "scheme": "UNIQUE(name) WHERE deleted_at IS NULL",
+      "live_rows_after_two_creates": 1,
+      "history_rows_at_retention_2": 2,
+      "delete_conflicts_at_retention_2": 0
+    }
+  ],
+  "conflict_curve_unique_name": [
+    {
+      "k": 2,
+      "conflicts": 1,
+      "repeat_creates": 1
+    },
+    {
+      "k": 3,
+      "conflicts": 2,
+      "repeat_creates": 2
+    },
+    {
+      "k": 4,
+      "conflicts": 3,
+      "repeat_creates": 3
+    },
+    {
+      "k": 5,
+      "conflicts": 4,
+      "repeat_creates": 4
+    },
+    {
+      "k": 6,
+      "conflicts": 5,
+      "repeat_creates": 5
+    },
+    {
+      "k": 7,
+      "conflicts": 6,
+      "repeat_creates": 6
+    },
+    {
+      "k": 8,
+      "conflicts": 7,
+      "repeat_creates": 7
+    },
+    {
+      "k": 9,
+      "conflicts": 8,
+      "repeat_creates": 8
+    },
+    {
+      "k": 10,
+      "conflicts": 9,
+      "repeat_creates": 9
+    },
+    {
+      "k": 11,
+      "conflicts": 10,
+      "repeat_creates": 10
+    },
+    {
+      "k": 12,
+      "conflicts": 11,
+      "repeat_creates": 11
+    }
+  ]
+}

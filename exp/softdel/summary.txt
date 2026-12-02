@@ -1,0 +1,56 @@
+== 1. 字段组合集合 ==
+  字段数=4 ⇒ 组合数=16（期望 16）
+  可用组合数=2
+    可用: UNIQUE(name, del_flag)
+    可用: UNIQUE(name, tenant, del_flag)
+
+== 2. 四组（8 行）：模型 vs SQLite vs 操作日志 ==
+  组                                    模型冲突  SQLite     冲突率%    日志%    偏差pp
+  G1/UNIQUE(name)/k=3                    12      12    66.67   0.00   66.67  一致
+      偏差记录: 名字=春季限定礼盒 方案=UNIQUE(name) 实测=66.67% 日志=0.00% 偏差=+66.67pp
+      偏差记录: 名字=经典帆布托特包 方案=UNIQUE(name) 实测=66.67% 日志=0.00% 偏差=+66.67pp
+      偏差记录: 名字=城市通勤双肩包 方案=UNIQUE(name) 实测=66.67% 日志=0.00% 偏差=+66.67pp
+      偏差记录: 名字=户外折叠水壶 方案=UNIQUE(name) 实测=66.67% 日志=0.00% 偏差=+66.67pp
+      偏差记录: 名字=家居香薰套装 方案=UNIQUE(name) 实测=66.67% 日志=0.00% 偏差=+66.67pp
+      偏差记录: 名字=轻量跑步鞋 方案=UNIQUE(name) 实测=66.67% 日志=0.00% 偏差=+66.67pp
+  G2/UNIQUE(name)/k=10                   54      54    90.00   0.00   90.00  一致
+      偏差记录: 名字=春季限定礼盒 方案=UNIQUE(name) 实测=90.00% 日志=0.00% 偏差=+90.00pp
+      偏差记录: 名字=经典帆布托特包 方案=UNIQUE(name) 实测=90.00% 日志=0.00% 偏差=+90.00pp
+      偏差记录: 名字=城市通勤双肩包 方案=UNIQUE(name) 实测=90.00% 日志=0.00% 偏差=+90.00pp
+      偏差记录: 名字=户外折叠水壶 方案=UNIQUE(name) 实测=90.00% 日志=0.00% 偏差=+90.00pp
+      偏差记录: 名字=家居香薰套装 方案=UNIQUE(name) 实测=90.00% 日志=0.00% 偏差=+90.00pp
+      偏差记录: 名字=轻量跑步鞋 方案=UNIQUE(name) 实测=90.00% 日志=0.00% 偏差=+90.00pp
+  G3/UNIQUE(name,del_flag)/k=3            0       0     0.00   0.00    0.00  一致
+  G4/UNIQUE(name,del_flag)/k=10           0       0     0.00   0.00    0.00  一致
+  G5/UNIQUE(name,deleted_at)/k=3          0       0     0.00   0.00    0.00  一致
+  G6/UNIQUE(name,deleted_at)/k=10         0       0     0.00   0.00    0.00  一致
+  G7/UNIQUE(name) WHERE deleted_at IS NULL/k=3        0       0     0.00   0.00    0.00  一致
+  G8/UNIQUE(name) WHERE deleted_at IS NULL/k=10        0       0     0.00   0.00    0.00  一致
+
+== 3. 冲突曲线（UNIQUE(name)，K 次创建） ==
+    K     实测冲突   理论 K-1
+    2        1        1  是
+    3        2        2  是
+    4        3        3  是
+    5        4        4  是
+    6        5        5  是
+    7        6        6  是
+    8        7        7  是
+    9        8        8  是
+   10        9        9  是
+   11       10       10  是
+   12       11       11  是
+
+== 4. 活行唯一性探针（同名连续创建两次） ==
+  A/UNIQUE(name)                   活行=1  活行唯一
+  B/UNIQUE(name,deleted_at)        活行=2  活行重复!
+  C/UNIQUE(name,del_flag)          活行=1  活行唯一
+  D/UNIQUE(name) WHERE deleted_at IS NULL 活行=1  活行唯一
+
+== 5. 历史保留（业务想留 2 条） ==
+  A/UNIQUE(name)                   实际保留=1 删除冲突=0 活行=0  模型一致
+  B/UNIQUE(name,deleted_at)        实际保留=2 删除冲突=0 活行=0  模型一致
+  C/UNIQUE(name,del_flag)          实际保留=1 删除冲突=1 活行=1  模型一致
+  D/UNIQUE(name) WHERE deleted_at IS NULL 实际保留=2 删除冲突=0 活行=0  模型一致
+
+全部一致。
