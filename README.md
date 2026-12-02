@@ -15,3 +15,22 @@
 make test
 go run ./cmd/gosvc demo
 ```
+
+## 并发丢写实验（internal/lostwrite）
+
+验证“按主键盲写丢写、乐观锁拦截丢写但重试拉长尾延迟”的可运行实验：
+
+- `internal/lostwrite/table/` 带锁行存储，模拟 `UPDATE ... WHERE id=?` 与 `UPDATE ... WHERE id=? AND version=?` 两种 SQL，每次读/写落一条操作日志
+- `internal/lostwrite/cohort/` 双栅栏并发队列：N 个事务先全部读到同一旧版本再提交，使并发重合次数确定为 N-1
+- `internal/lostwrite/analyze/` 只读操作日志独立重算丢写、陈旧重合与被拦截重合，输出偏差
+- `internal/lostwrite/catalog/` 五张表清单，必须带版本集合 = 有并发编辑入口的表（product/inventory/price/customer，op_log 只追加除外）
+- `tools/audit_ops_log.py` 独立 Python 审计器，只读 JSONL 交叉核对
+
+```
+make test                                  # 含 -race 的全部断言
+go run ./cmd/lostwrite                     # 跑实验，产物在 artifacts/lostwrite/
+python3 -I tools/audit_ops_log.py artifacts/lostwrite/ops_log.jsonl
+```
+
+产物：`ops_log.jsonl`（逐条操作日志）、`audit_summary.json`（分组核对与偏差）、`report.md`（完整报告）。
+
