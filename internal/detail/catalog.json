@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "domain": "order_detail",
+  "endpoint": "GET /orders/:id/detail",
+  "seed": 20261203,
+  "budget_bytes": 1024,
+  "budget_note": "网关《订单详情接口响应体规范》：单响应未压缩 body 预算 B=1024 字节（1 KiB）；网关 access log 的 body_bytes 与之一致，gzip_bytes 为开启压缩后的传输字节，仅作流量参考。",
+  "common_fields": ["order_no", "status", "total_amount"],
+  "common_note": "各端用量集合的交集；任何 fields/view 投影都强制并集保留这三个字段，不允许被调用方裁掉。",
+  "clients": [
+    {
+      "id": "web",
+      "name": "主前端（C 端订单详情页，题面“前端只用三个”）",
+      "uses": ["order_no", "status", "total_amount"]
+    },
+    {
+      "id": "mobile",
+      "name": "移动端 App 订单详情",
+      "uses": ["order_no", "status", "total_amount", "user_name", "contact_phone", "created_at", "paid_at", "pay_amount", "freight_amount", "carrier_code", "tracking_no", "receiver_address"]
+    },
+    {
+      "id": "mini",
+      "name": "微信小程序订单详情",
+      "uses": ["order_no", "status", "total_amount", "user_name", "contact_phone", "created_at", "pay_amount", "tracking_no"]
+    },
+    {
+      "id": "pc",
+      "name": "PC 商家后台订单详情",
+      "uses": ["order_no", "status", "total_amount", "user_id", "user_name", "user_phone", "contact_name", "contact_phone", "order_type", "channel", "created_at", "tags", "goods_amount", "discount_amount", "coupon_amount", "freight_amount", "tax_amount", "pay_amount", "points_earned", "carrier_code", "tracking_no", "receiver_name", "receiver_address", "items"]
+    },
+    {
+      "id": "bi",
+      "name": "数据对账端（财务/审计）",
+      "uses": ["order_no", "status", "total_amount", "goods_amount", "discount_amount", "coupon_id", "coupon_amount", "freight_amount", "tax_amount", "pay_amount", "refund_amount", "points_used", "points_earned", "order_type", "channel", "currency", "created_at", "updated_at"]
+    }
+  ],
+  "groups": [
+    {
+      "id": "G1_core",
+      "name": "公共集（必保下限，主前端实际用量）",
+      "view": "core",
+      "field_count": 3,
+      "fields": ["order_no", "status", "total_amount"]
+    },
+    {
+      "id": "G2_light",
+      "name": "轻量视图（移动端 App 用量集）",
+      "view": "mobile",
+      "field_count": 12,
+      "fields": ["order_no", "status", "total_amount", "user_name", "contact_phone", "created_at", "paid_at", "pay_amount", "freight_amount", "carrier_code", "tracking_no", "receiver_address"]
+    },
+    {
+      "id": "G3_wide",
+      "name": "宽视图（PC 商家后台用量集，含明细数组）",
+      "view": "pc",
+      "field_count": 24,
+      "fields": ["order_no", "status", "total_amount", "user_id", "user_name", "user_phone", "contact_name", "contact_phone", "order_type", "channel", "created_at", "tags", "goods_amount", "discount_amount", "coupon_amount", "freight_amount", "tax_amount", "pay_amount", "points_earned", "carrier_code", "tracking_no", "receiver_name", "receiver_address", "items"]
+    },
+    {
+      "id": "G4_full",
+      "name": "写死全量（现状：40 字段全量返回，不带裁剪）",
+      "view": "full",
+      "field_count": 40,
+      "fields": [
+        "order_no", "status", "total_amount",
+        "user_id", "user_name", "user_phone", "user_avatar", "buyer_remark", "contact_name", "contact_phone", "invoice_title",
+        "order_type", "channel", "source", "currency", "created_at", "paid_at", "updated_at", "expire_at", "cancel_reason", "tags",
+        "goods_amount", "discount_amount", "coupon_id", "coupon_amount", "freight_amount", "tax_amount", "pay_amount", "refund_amount", "points_used", "points_earned",
+        "ship_type", "carrier_code", "tracking_no", "receiver_name", "receiver_phone", "receiver_address", "warehouse_id", "estimated_delivery_at",
+        "items"
+      ]
+    }
+  ],
+  "fields": [
+    {"key": "order_no", "label": "订单号", "category": "core", "common": true, "kind": "order_no"},
+    {"key": "status", "label": "订单状态", "category": "core", "common": true, "kind": "status"},
+    {"key": "total_amount", "label": "订单总额(元)", "category": "core", "common": true, "kind": "amount_total"},
+
+    {"key": "user_id", "label": "买家用户ID", "category": "buyer", "common": false, "kind": "user_id"},
+    {"key": "user_name", "label": "买家昵称", "category": "buyer", "common": false, "kind": "cn_name"},
+    {"key": "user_phone", "label": "买家手机号(脱敏)", "category": "buyer", "common": false, "kind": "phone_masked"},
+    {"key": "user_avatar", "label": "买家头像URL", "category": "buyer", "common": false, "kind": "avatar_url"},
+    {"key": "buyer_remark", "label": "买家备注", "category": "buyer", "common": false, "kind": "remark"},
+    {"key": "contact_name", "label": "联系人姓名", "category": "buyer", "common": false, "kind": "cn_name"},
+    {"key": "contact_phone", "label": "联系人手机号", "category": "buyer", "common": false, "kind": "phone"},
+    {"key": "invoice_title", "label": "发票抬头", "category": "buyer", "common": false, "kind": "invoice"},
+
+    {"key": "order_type", "label": "订单类型", "category": "order", "common": false, "kind": "order_type"},
+    {"key": "channel", "label": "下单渠道", "category": "order", "common": false, "kind": "channel"},
+    {"key": "source", "label": "流量来源", "category": "order", "common": false, "kind": "source"},
+    {"key": "currency", "label": "币种", "category": "order", "common": false, "kind": "currency"},
+    {"key": "created_at", "label": "下单时间", "category": "order", "common": false, "kind": "ts_created"},
+    {"key": "paid_at", "label": "支付时间", "category": "order", "common": false, "kind": "ts_paid"},
+    {"key": "updated_at", "label": "更新时间", "category": "order", "common": false, "kind": "ts_updated"},
+    {"key": "expire_at", "label": "超时取消时间", "category": "order", "common": false, "kind": "ts_expire"},
+    {"key": "cancel_reason", "label": "取消原因", "category": "order", "common": false, "kind": "cancel_reason"},
+    {"key": "tags", "label": "订单标签", "category": "order", "common": false, "kind": "tags"},
+
+    {"key": "goods_amount", "label": "商品总额(元)", "category": "money", "common": false, "kind": "amount_goods"},
+    {"key": "discount_amount", "label": "优惠金额(元)", "category": "money", "common": false, "kind": "amount_discount"},
+    {"key": "coupon_id", "label": "优惠券ID", "category": "money", "common": false, "kind": "coupon_id"},
+    {"key": "coupon_amount", "label": "优惠券抵扣(元)", "category": "money", "common": false, "kind": "amount_coupon"},
+    {"key": "freight_amount", "label": "运费(元)", "category": "money", "common": false, "kind": "amount_freight"},
+    {"key": "tax_amount", "label": "税额(元)", "category": "money", "common": false, "kind": "amount_tax"},
+    {"key": "pay_amount", "label": "实付金额(元)", "category": "money", "common": false, "kind": "amount_pay"},
+    {"key": "refund_amount", "label": "退款金额(元)", "category": "money", "common": false, "kind": "amount_refund"},
+    {"key": "points_used", "label": "使用积分", "category": "money", "common": false, "kind": "points_used"},
+    {"key": "points_earned", "label": "赠送积分", "category": "money", "common": false, "kind": "points_earned"},
+
+    {"key": "ship_type", "label": "配送方式", "category": "logistics", "common": false, "kind": "ship_type"},
+    {"key": "carrier_code", "label": "承运商编码", "category": "logistics", "common": false, "kind": "carrier"},
+    {"key": "tracking_no", "label": "运单号", "category": "logistics", "common": false, "kind": "tracking"},
+    {"key": "receiver_name", "label": "收货人姓名", "category": "logistics", "common": false, "kind": "cn_name"},
+    {"key": "receiver_phone", "label": "收货人手机号", "category": "logistics", "common": false, "kind": "phone"},
+    {"key": "receiver_address", "label": "收货地址", "category": "logistics", "common": false, "kind": "address"},
+    {"key": "warehouse_id", "label": "发货仓ID", "category": "logistics", "common": false, "kind": "warehouse"},
+    {"key": "estimated_delivery_at", "label": "预计送达时间", "category": "logistics", "common": false, "kind": "ts_eta"},
+
+    {"key": "items", "label": "商品明细数组", "category": "composite", "common": false, "kind": "items"}
+  ]
+}

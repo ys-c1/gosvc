@@ -3,6 +3,8 @@ package api
 
 import (
 	"fmt"
+	"net/url"
+	"strings"
 
 	"gosvc/internal/idem"
 	"gosvc/internal/model"
@@ -63,7 +65,16 @@ func New(opt Options) (*App, error) {
 
 // Serve 跑一次请求：匹配路由、过中间件链、写回响应。
 func (a *App) Serve(req *Req) *Resp {
-	h, vars, ok := a.Router.Match(req.Method, req.Path)
+	// 路由只匹配 path 部分；query 解析到 req.Query 供处理器使用。
+	path := req.Path
+	if i := strings.IndexByte(path, '?'); i >= 0 {
+		req.RawQuery = path[i+1:]
+		path = path[:i]
+		if q, err := url.ParseQuery(req.RawQuery); err == nil {
+			req.Query = q
+		}
+	}
+	h, vars, ok := a.Router.Match(req.Method, path)
 	if !ok {
 		return &Resp{Code: 404, Body: []byte("no route")}
 	}

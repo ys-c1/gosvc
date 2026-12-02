@@ -1,7 +1,10 @@
 // Package model 放服务端共用的请求、响应与上下文类型。
 package model
 
-import "errors"
+import (
+	"errors"
+	"net/url"
+)
 
 var (
 	ErrBadRequest = errors.New("参数非法")
@@ -11,12 +14,14 @@ var (
 
 // Req 是一次请求。
 type Req struct {
-	Method string
-	Path   string
-	Tenant string
-	Token  string
-	Body   []byte
-	Vars   map[string]string
+	Method   string
+	Path     string
+	RawQuery string
+	Query    url.Values
+	Tenant   string
+	Token    string
+	Body     []byte
+	Vars     map[string]string
 }
 
 // Resp 是一次响应。
