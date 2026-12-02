@@ -15,3 +15,11 @@
 make test
 go run ./cmd/gosvc demo
 ```
+
+## 位点提交时机核验
+
+针对「先提交位点再处理导致失败即完成」的账单重复/丢失问题，仓库附带一套可复现核验：
+
+- 报告：`artifacts/位点提交时机核验报告.md`（两条顺序定理的证明、`|提交时机集合|=处理阶段边界数=4`、四组 N=10000 × 失败率 1%/20% 的逐条日志对账与偏差）
+- 实验室：`bash artifacts/offset_lab/run.sh`（Python 标准库，133 项断言；产物在 `artifacts/offset_lab/run/`）
+- Go 参考实现与不变量测试：`internal/consume/`（`make test` 含万条四组恒等式）
