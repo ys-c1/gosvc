@@ -1,0 +1,113 @@
+{
+  "proof": {
+    "hold_identity": true,
+    "canonical_hold_ms": 1412,
+    "canonical_local_ms": 12,
+    "canonical_remote_ms": 1400,
+    "canonical_remote_share_pct": 99.15,
+    "exact_remote_sum_zero_local_ms": 1400,
+    "moved_pre_remote_outside_conn_ms": 850,
+    "moved_conn_hold_ms": 562,
+    "moved_conn_local_ms": 12,
+    "moved_conn_remote_stay_ms": 550,
+    "conn_hold_reduction_ms": 850,
+    "canonical_segments": [
+      {
+        "kind": "sql",
+        "name": "orders.insert",
+        "start_ns": 0,
+        "end_ns": 5000000
+      },
+      {
+        "kind": "remote",
+        "name": "inventory.stockQuery",
+        "group": "G1",
+        "start_ns": 5000000,
+        "end_ns": 55000000
+      },
+      {
+        "kind": "sql",
+        "name": "order_items.batchInsert",
+        "start_ns": 55000000,
+        "end_ns": 59000000
+      },
+      {
+        "kind": "remote",
+        "name": "risk.evaluate",
+        "group": "G2",
+        "start_ns": 59000000,
+        "end_ns": 859000000
+      },
+      {
+        "kind": "remote",
+        "name": "coupon.lock",
+        "group": "G3",
+        "start_ns": 859000000,
+        "end_ns": 1059000000
+      },
+      {
+        "kind": "remote",
+        "name": "ledger.post",
+        "group": "G4",
+        "start_ns": 1059000000,
+        "end_ns": 1409000000
+      },
+      {
+        "kind": "sql",
+        "name": "idem.mark",
+        "start_ns": 1409000000,
+        "end_ns": 1412000000
+      }
+    ],
+    "moved_pre_remote_segments": [
+      {
+        "kind": "remote",
+        "name": "inventory.stockQuery",
+        "group": "G1",
+        "start_ns": 0,
+        "end_ns": 50000000
+      },
+      {
+        "kind": "remote",
+        "name": "risk.evaluate",
+        "group": "G2",
+        "start_ns": 50000000,
+        "end_ns": 850000000
+      }
+    ],
+    "moved_conn_segments": [
+      {
+        "kind": "sql",
+        "name": "orders.insert",
+        "start_ns": 0,
+        "end_ns": 5000000
+      },
+      {
+        "kind": "sql",
+        "name": "order_items.batchInsert",
+        "start_ns": 5000000,
+        "end_ns": 9000000
+      },
+      {
+        "kind": "remote",
+        "name": "coupon.lock",
+        "group": "G3",
+        "start_ns": 9000000,
+        "end_ns": 209000000
+      },
+      {
+        "kind": "remote",
+        "name": "ledger.post",
+        "group": "G4",
+        "start_ns": 209000000,
+        "end_ns": 559000000
+      },
+      {
+        "kind": "sql",
+        "name": "idem.mark",
+        "start_ns": 559000000,
+        "end_ns": 562000000
+      }
+    ]
+  }
+}

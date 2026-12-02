@@ -1,0 +1,2 @@
+group,call,zh,duration_ms,need_connections,demand_pool_ratio_pct,relative_over_pool_pct,monitor_plateau_avg_ratio_pct,monitor_peak_avg_ratio_pct,monitor_peak_max_ratio_pct,ratio_dev_vs_watermark_pp,demand_dev_vs_watermark_pp,model_monitor_gap_connections,peak_queue_max,reason
+G2,risk.evaluate,风控评估(慢依赖),800,24.00,120.0,20.0,100.0,100.0,100.0,20.0,40.0,4.00,3044,峰值 λ=30 req/s 下 Little 需求 24.0 连接 > 池容 20（临界 λ_crit=25.0）
