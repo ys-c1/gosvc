@@ -51,6 +51,10 @@ type App struct {
 	Router *Router
 	Idem   *Store
 	Opt    Options
+	// rate 是跨请求复用的令牌桶中间件：限流状态保存在中间件闭包里，
+	// 必须在 App 构造时创建一次；若每次 Serve 都调用 mw.RateLimit 新建，
+	// 桶会随请求重置，限流永不生效。
+	rate Middleware
 }
 
 // New 建应用。
@@ -58,7 +62,12 @@ func New(opt Options) (*App, error) {
 	if err := opt.validate(); err != nil {
 		return nil, err
 	}
-	return &App{Router: router.New(), Idem: idem.New(seconds(opt.IdemTTL)), Opt: opt}, nil
+	return &App{
+		Router: router.New(),
+		Idem:   idem.New(seconds(opt.IdemTTL)),
+		Opt:    opt,
+		rate:   mw.RateLimit(opt.RatePerSec),
+	}, nil
 }
 
 // Serve 跑一次请求：匹配路由、过中间件链、写回响应。
@@ -78,7 +87,7 @@ func (a *App) Serve(req *Req) *Resp {
 		mw.Recover(),
 		mw.RequestID(),
 		mw.TenantAuth(a.Opt.Tokens),
-		mw.RateLimit(a.Opt.RatePerSec),
+		a.rate,
 	)
 	chain(c)
 	return c.Resp

@@ -58,8 +58,13 @@ func (s *Store) Do(key string, fn func() *model.Resp) (*model.Resp, bool) {
 	if resp == nil {
 		return &model.Resp{Code: 500}, false
 	}
-	s.mu.Lock()
-	s.m[key] = entry{resp: resp, at: time.Now()}
-	s.mu.Unlock()
+	// 只缓存已形成业务结果的响应（码 < 400）。4xx/5xx 表示请求被拒绝或执行中断，
+	// 不是可复用的幂等结果：若把 500/429 也按 key 缓存，调用方用同键重试时
+	// 只会命中旧错误、不会重新执行，瞬时故障被放大成“重试必败”。
+	if resp.Code < 400 {
+		s.mu.Lock()
+		s.m[key] = entry{resp: resp, at: time.Now()}
+		s.mu.Unlock()
+	}
 	return resp, false
 }
