@@ -72,8 +72,27 @@ type Bucket struct {
 	last     time.Time
 }
 
-// RateLimit 按租户限速，超额返回 429。
+// RateLimit 按租户限速，超额返回 429。桶在首次请求时按满容量建立
+// （新实例冷启动自带 C=rate 的初始突发额度，对应 warmlab 里的满桶敞开窗口）。
 func RateLimit(perSec int) model.Middleware {
+	return RateLimitSeeded(perSec, float64(perSec), float64(perSec))
+}
+
+// RateLimitSeeded 与 RateLimit 相同，但桶补充速率、桶容量与新建租户桶的
+// 初始令牌分别由 perSec、capacity、seed 给出。预热过的实例用
+// seed=B(Tw)=max(0,C-R·Tw) 建桶，入池瞬间就不再拥有冷启动的满桶突发额度。
+// seed 会被截断到 [0, capacity]；capacity<=0 时回退为 perSec。
+// 中间件实例（及其桶表）必须只构建一次并跨请求复用，限流状态才留在实例内存里。
+func RateLimitSeeded(perSec int, capacity, seed float64) model.Middleware {
+	if capacity <= 0 {
+		capacity = float64(perSec)
+	}
+	if seed < 0 {
+		seed = 0
+	}
+	if seed > capacity {
+		seed = capacity
+	}
 	buckets := map[string]*Bucket{}
 	var mu sync.Mutex
 	return func(next model.Handler) model.Handler {
@@ -82,7 +101,7 @@ func RateLimit(perSec int) model.Middleware {
 			mu.Lock()
 			b, ok := buckets[key]
 			if !ok {
-				b = &Bucket{capacity: float64(perSec), rate: float64(perSec), tokens: float64(perSec), last: time.Now()}
+				b = &Bucket{capacity: capacity, rate: float64(perSec), tokens: seed, last: time.Now()}
 				buckets[key] = b
 			}
 			now := time.Now()
