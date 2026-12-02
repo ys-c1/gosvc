@@ -9,9 +9,11 @@
 - `internal/idem/` 带 TTL 的幂等表
 - `internal/tx/` 顺序执行、逆序补偿
 - `internal/health/` 健康聚合与排空
+- `internal/timeout/` 超时层级模拟：证明外层超时必须大于内层，见 `docs/timeout-hierarchy.md`
 - `cmd/gosvc/` 命令行演示
 
 ```
 make test
 go run ./cmd/gosvc demo
+go run ./cmd/gosvc timeoutlab
 ```

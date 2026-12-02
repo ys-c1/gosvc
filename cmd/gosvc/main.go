@@ -10,8 +10,12 @@ import (
 
 func main() {
 	if len(os.Args) < 2 {
-		fmt.Fprintln(os.Stderr, "usage: gosvc demo")
+		fmt.Fprintln(os.Stderr, "usage: gosvc demo|timeoutlab")
 		os.Exit(2)
+	}
+	if os.Args[1] == "timeoutlab" {
+		timeoutlab()
+		return
 	}
 	app, err := api.New(api.DefaultOptions())
 	if err != nil {
