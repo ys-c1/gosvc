@@ -1,7 +1,10 @@
 // Package model 放服务端共用的请求、响应与上下文类型。
 package model
 
-import "errors"
+import (
+	"context"
+	"errors"
+)
 
 var (
 	ErrBadRequest = errors.New("参数非法")
@@ -31,7 +34,20 @@ type Ctx struct {
 	Resp    *Resp
 	aborted bool
 	kv      map[string]string
+	// cancel 是上游传下来的取消上下文，等价于 net/http 里
+	// Request.Context()：调用处查 Err() 即可。只读；未绑定时为 nil，
+	// 调用处遇到 nil 视为未取消（判空是这段逻辑的成本之一）。
+	cancel context.Context
 }
+
+// WithCancel 绑定上游取消上下文。
+func (c *Ctx) WithCancel(ctx context.Context) *Ctx {
+	c.cancel = ctx
+	return c
+}
+
+// CancelCtx 返回上游取消上下文；未绑定时为 nil。
+func (c *Ctx) CancelCtx() context.Context { return c.cancel }
 
 // NewCtx 建上下文。
 func NewCtx(r *Req) *Ctx {

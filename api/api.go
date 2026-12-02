@@ -4,6 +4,7 @@ package api
 import (
 	"fmt"
 
+	"gosvc/internal/cancel"
 	"gosvc/internal/idem"
 	"gosvc/internal/model"
 	"gosvc/internal/mw"
@@ -23,8 +24,8 @@ type (
 
 // Options 是所有可调参数的唯一入口。
 type Options struct {
-	RatePerSec int           // 每租户每秒许可请求数，默认 10
-	IdemTTL    int           // 幂等键存活秒数，默认 60
+	RatePerSec int               // 每租户每秒许可请求数，默认 10
+	IdemTTL    int               // 幂等键存活秒数，默认 60
 	Tokens     map[string]string // token -> tenant
 }
 
@@ -62,7 +63,14 @@ func New(opt Options) (*App, error) {
 }
 
 // Serve 跑一次请求：匹配路由、过中间件链、写回响应。
-func (a *App) Serve(req *Req) *Resp {
+func (a *App) Serve(req *Req) *Resp { return a.serve(req, nil) }
+
+// ServeCanceled 跑一次请求，并把上游取消绑进 Ctx（等价于 HTTP 层把
+// Request.Context() 传进来）。取消只落在 Ctx 上；处理器不查它，
+// 所以取消本身不改变执行路径。
+func (a *App) ServeCanceled(req *Req, up *cancel.Upstream) *Resp { return a.serve(req, up) }
+
+func (a *App) serve(req *Req, up *cancel.Upstream) *Resp {
 	h, vars, ok := a.Router.Match(req.Method, req.Path)
 	if !ok {
 		return &Resp{Code: 404, Body: []byte("no route")}
@@ -74,6 +82,9 @@ func (a *App) Serve(req *Req) *Resp {
 		req.Vars[k] = v
 	}
 	c := model.NewCtx(req)
+	if up != nil {
+		up.Bind(c)
+	}
 	chain := mw.Chain(h,
 		mw.Recover(),
 		mw.RequestID(),
