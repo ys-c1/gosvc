@@ -1,0 +1,58 @@
+[
+  {
+    "field": "amount",
+    "label": "订单金额（应付/交易金额）",
+    "canonical_true_fen": 10000,
+    "buggy_v2_same_name_fen_under_old_name": {
+      "amount": 10000
+    },
+    "hard_renamed_only_new_key": {
+      "amount_fen": 10000
+    },
+    "dual_write_transition": {
+      "amount": 100,
+      "amount_fen": 10000
+    },
+    "dual_write_invariant_ok": true,
+    "old_caller_reads_legacy_name": {
+      "interpreted_unit": "yuan",
+      "name": "amount",
+      "ok": true,
+      "value_yuan": 100
+    },
+    "new_caller_reads_new_name": {
+      "interpreted_unit": "fen",
+      "name": "amount_fen",
+      "ok": true,
+      "value_fen": 10000
+    }
+  },
+  {
+    "field": "refund_amount",
+    "label": "退款金额",
+    "canonical_true_fen": 5000,
+    "buggy_v2_same_name_fen_under_old_name": {
+      "refund_amount": 5000
+    },
+    "hard_renamed_only_new_key": {
+      "refund_amount_fen": 5000
+    },
+    "dual_write_transition": {
+      "refund_amount": 50,
+      "refund_amount_fen": 5000
+    },
+    "dual_write_invariant_ok": true,
+    "old_caller_reads_legacy_name": {
+      "interpreted_unit": "yuan",
+      "name": "refund_amount",
+      "ok": true,
+      "value_yuan": 50
+    },
+    "new_caller_reads_new_name": {
+      "interpreted_unit": "fen",
+      "name": "refund_amount_fen",
+      "ok": true,
+      "value_fen": 5000
+    }
+  }
+]

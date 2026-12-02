@@ -1,0 +1,240 @@
+{
+  "scenario_id": "amount-unit-dualwrite-20261203",
+  "title": "金额字段元/分同名歧义 × 四组调用方对账确定性场景",
+  "note": "题面只给了机制与参数（示例调用方跨版本数取 3 与 10，语义变更字段两个），没有提供线上日志。本文件是为本次证明与对账构造的确定性场景输入：调用方合同单位、各流量格计数、跨版本事件的原始字面量与重试/重复结构都是显式常量。gencalldata 只把它展开成 call-log.jsonl，amountrecon 只读取 call-log.jsonl 与独立的 reconciliation.json，任何结果数字都不是内置的。真实接入时把 call-log.jsonl 换成网关/访问日志导出、reconciliation.json 换成结算对账导出即可，引擎不变。",
+  "window_start": "2026-11-20T09:00:00+08:00",
+  "parameters": {
+    "example_cross_counts": [3, 10],
+    "semantic_changed_field_count": 2
+  },
+  "callers": [
+    {
+      "id": "caller-order-legacy",
+      "label": "老订单中台（v1 合同，按元解释 amount/refund_amount）",
+      "contract_unit": "yuan",
+      "cells": [
+        {
+          "field": "amount",
+          "flow": "order",
+          "served": "v1",
+          "same_count": 47,
+          "yuan_cycle": [99, 199, 299.5, 499, 12.8, 88.8]
+        },
+        {
+          "field": "amount",
+          "flow": "order",
+          "served": "v2",
+          "same_count": 0,
+          "yuan_cycle": [],
+          "cross": [
+            {"ref_id": "ORD-G1-001", "attempt": 1, "raw": 10000, "idempotency_key": "idem-g1-ord001-a1"},
+            {"ref_id": "ORD-G1-001", "attempt": 2, "raw": 10000, "idempotency_key": "idem-g1-ord001-a2", "note": "读超时后调用方换新幂等键重试，两次都打到 v2"},
+            {"ref_id": "ORD-G1-003", "attempt": 1, "raw": 25050}
+          ]
+        },
+        {
+          "field": "refund_amount",
+          "flow": "refund",
+          "served": "v1",
+          "same_count": 12,
+          "yuan_cycle": [50, 120.5, 300, 19.9]
+        },
+        {
+          "field": "refund_amount",
+          "flow": "refund",
+          "served": "v2",
+          "same_count": 0,
+          "yuan_cycle": [],
+          "cross": [
+            {"ref_id": "RFD-G1-007", "attempt": 1, "raw": 5000}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caller-pay-new",
+      "label": "新支付网关（v2 合同，按分解释同名金额字段）",
+      "contract_unit": "fen",
+      "cells": [
+        {
+          "field": "amount",
+          "flow": "order",
+          "served": "v2",
+          "same_count": 120,
+          "yuan_cycle": [100, 200, 50.5, 88.88, 129.99, 360]
+        },
+        {
+          "field": "amount",
+          "flow": "order",
+          "served": "v1",
+          "same_count": 0,
+          "yuan_cycle": [],
+          "cross": [
+            {"ref_id": "ORD-G2-001", "attempt": 1, "raw": 100},
+            {"ref_id": "ORD-G2-002", "attempt": 1, "raw": 100},
+            {"ref_id": "ORD-G2-003", "attempt": 1, "raw": 100},
+            {"ref_id": "ORD-G2-004", "attempt": 1, "raw": 100},
+            {"ref_id": "ORD-G2-005", "attempt": 1, "raw": 100},
+            {"ref_id": "ORD-G2-006", "attempt": 1, "raw": 200},
+            {"ref_id": "ORD-G2-007", "attempt": 1, "raw": 200},
+            {"ref_id": "ORD-G2-008", "attempt": 1, "raw": 200},
+            {"ref_id": "ORD-G2-009", "attempt": 1, "raw": 50},
+            {"ref_id": "ORD-G2-010", "attempt": 1, "raw": 50}
+          ]
+        },
+        {
+          "field": "refund_amount",
+          "flow": "refund",
+          "served": "v2",
+          "same_count": 30,
+          "yuan_cycle": [30, 88.5, 150, 12.99]
+        },
+        {
+          "field": "refund_amount",
+          "flow": "refund",
+          "served": "v1",
+          "same_count": 0,
+          "yuan_cycle": [],
+          "cross": [
+            {"ref_id": "RFD-G2-001", "attempt": 1, "raw": 88},
+            {"ref_id": "RFD-G2-002", "attempt": 1, "raw": 66.5},
+            {"ref_id": "RFD-G2-003", "attempt": 1, "raw": 120},
+            {"ref_id": "RFD-G2-004", "attempt": 1, "raw": 45.25}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caller-ops-gateway",
+      "label": "运维聚合网关（沿用老契约按名字透传，v1/v2 混合路由）",
+      "contract_unit": "yuan",
+      "cells": [
+        {
+          "field": "amount",
+          "flow": "order",
+          "served": "v1",
+          "same_count": 80,
+          "yuan_cycle": [199, 99, 399, 129.5, 59.9]
+        },
+        {
+          "field": "amount",
+          "flow": "order",
+          "served": "v2",
+          "same_count": 0,
+          "yuan_cycle": [],
+          "cross": [
+            {"ref_id": "ORD-G3-001", "attempt": 1, "raw": 12999},
+            {"ref_id": "ORD-G3-002", "attempt": 1, "raw": 9900},
+            {"ref_id": "ORD-G3-003", "attempt": 1, "raw": 19900},
+            {"ref_id": "ORD-G3-004", "attempt": 1, "raw": 25050},
+            {"ref_id": "ORD-G3-005", "attempt": 1, "raw": 8888},
+            {"ref_id": "ORD-G3-006", "attempt": 1, "raw": 15800},
+            {"ref_id": "ORD-G3-007", "attempt": 1, "raw": 39900},
+            {"ref_id": "ORD-G3-008", "attempt": 1, "raw": 6600},
+            {"ref_id": "ORD-G3-009", "attempt": 1, "raw": 12000},
+            {"ref_id": "ORD-G3-010", "attempt": 1, "raw": 7550},
+            {"ref_id": "ORD-G3-011", "attempt": 1, "raw": 23999},
+            {"ref_id": "ORD-G3-012", "attempt": 1, "raw": 5000},
+            {"ref_id": "ORD-G3-013", "attempt": 1, "raw": 32000},
+            {"ref_id": "ORD-G3-014", "attempt": 1, "raw": 10800},
+            {"ref_id": "ORD-G3-015", "attempt": 1, "raw": 4500},
+            {"ref_id": "ORD-G3-016", "attempt": 1, "raw": 18888}
+          ]
+        },
+        {
+          "field": "refund_amount",
+          "flow": "refund",
+          "served": "v1",
+          "same_count": 20,
+          "yuan_cycle": [45, 100, 25.5]
+        },
+        {
+          "field": "refund_amount",
+          "flow": "refund",
+          "served": "v2",
+          "same_count": 0,
+          "yuan_cycle": [],
+          "cross": [
+            {"ref_id": "RFD-G3-001", "attempt": 1, "raw": 3000, "idempotency_key": "idem-g3-rfd001-a1"},
+            {"ref_id": "RFD-G3-001", "attempt": 2, "raw": 3000, "idempotency_key": "idem-g3-rfd001-a2", "note": "退款回调 504 后重试"},
+            {"ref_id": "RFD-G3-002", "attempt": 1, "raw": 1250},
+            {"ref_id": "RFD-G3-003", "attempt": 1, "raw": 8800},
+            {"ref_id": "RFD-G3-004", "attempt": 1, "raw": 2499},
+            {"ref_id": "RFD-G3-005", "attempt": 1, "raw": 5600}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caller-dw-sync",
+      "label": "数仓对账同步任务（新数仓统一按分建模，批量拉取两版数据）",
+      "contract_unit": "fen",
+      "cells": [
+        {
+          "field": "amount",
+          "flow": "order",
+          "served": "v2",
+          "same_count": 200,
+          "yuan_cycle": [100, 250, 79.9, 1200, 15.6]
+        },
+        {
+          "field": "amount",
+          "flow": "order",
+          "served": "v1",
+          "same_count": 0,
+          "yuan_cycle": [],
+          "cross": [
+            {"ref_id": "ORD-G4-001", "attempt": 1, "raw": 50},
+            {"ref_id": "ORD-G4-002", "attempt": 1, "raw": 128.5},
+            {"ref_id": "ORD-G4-003", "attempt": 1, "raw": 99},
+            {"ref_id": "ORD-G4-004", "attempt": 1, "raw": 200},
+            {"ref_id": "ORD-G4-005", "attempt": 1, "raw": 39.9},
+            {"ref_id": "ORD-G4-006", "attempt": 1, "raw": 150},
+            {"ref_id": "ORD-G4-007", "attempt": 1, "raw": 75.25},
+            {"ref_id": "ORD-G4-008", "attempt": 1, "raw": 300},
+            {"ref_id": "ORD-G4-009", "attempt": 1, "raw": 88},
+            {"ref_id": "ORD-G4-010", "attempt": 1, "raw": 199.99},
+            {"ref_id": "ORD-G4-011", "attempt": 1, "raw": 60},
+            {"ref_id": "ORD-G4-012", "attempt": 1, "raw": 420},
+            {"ref_id": "ORD-G4-013", "attempt": 1, "raw": 12.8},
+            {"ref_id": "ORD-G4-014", "attempt": 1, "raw": 256},
+            {"ref_id": "ORD-G4-015", "attempt": 1, "raw": 88.88},
+            {"ref_id": "ORD-G4-016", "attempt": 1, "raw": 175.5},
+            {"ref_id": "ORD-G4-017", "attempt": 1, "raw": 9.99},
+            {"ref_id": "ORD-G4-018", "attempt": 1, "raw": 320},
+            {"ref_id": "ORD-G4-019", "attempt": 1, "raw": 66.6},
+            {"ref_id": "ORD-G4-020", "attempt": 1, "raw": 240},
+            {"ref_id": "ORD-G4-021", "attempt": 1, "raw": 101.01},
+            {"ref_id": "ORD-G4-022", "attempt": 1, "raw": 58},
+            {"ref_id": "ORD-G4-007", "attempt": 1, "raw": 75.25, "note": "分页边界重叠，同一订单在第 7 页与第 8 页各出现一次"},
+            {"ref_id": "ORD-G4-015", "attempt": 1, "raw": 88.88, "note": "分页边界重叠，同一订单在相邻页重复"}
+          ]
+        },
+        {
+          "field": "refund_amount",
+          "flow": "refund",
+          "served": "v2",
+          "same_count": 40,
+          "yuan_cycle": [20, 88, 156.5]
+        },
+        {
+          "field": "refund_amount",
+          "flow": "refund",
+          "served": "v1",
+          "same_count": 0,
+          "yuan_cycle": [],
+          "cross": [
+            {"ref_id": "RFD-G4-001", "attempt": 1, "raw": 45},
+            {"ref_id": "RFD-G4-002", "attempt": 1, "raw": 120.5},
+            {"ref_id": "RFD-G4-003", "attempt": 1, "raw": 19.99},
+            {"ref_id": "RFD-G4-004", "attempt": 1, "raw": 300},
+            {"ref_id": "RFD-G4-005", "attempt": 1, "raw": 77.77},
+            {"ref_id": "RFD-G4-006", "attempt": 1, "raw": 8.8},
+            {"ref_id": "RFD-G4-007", "attempt": 1, "raw": 156},
+            {"ref_id": "RFD-G4-008", "attempt": 1, "raw": 64.25}
+          ]
+        }
+      ]
+    }
+  ]
+}

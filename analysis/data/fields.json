@@ -1,0 +1,69 @@
+{
+  "yuan_per_fen": 100,
+  "comment": "字段目录：semantic_changed=true 的字段就是 v1(元)→v2(分) 同名变义的字段，过渡期必须双写。题目参数给定语义变更字段两个。",
+  "fields": [
+    {
+      "name": "amount",
+      "label": "订单金额（应付/交易金额）",
+      "semantic_changed": true,
+      "v1_unit": "yuan",
+      "v2_unit": "fen",
+      "new_name": "amount_fen",
+      "dual_write": true
+    },
+    {
+      "name": "refund_amount",
+      "label": "退款金额",
+      "semantic_changed": true,
+      "v1_unit": "yuan",
+      "v2_unit": "fen",
+      "new_name": "refund_amount_fen",
+      "dual_write": true
+    },
+    {
+      "name": "order_id",
+      "label": "订单号",
+      "semantic_changed": false,
+      "v1_unit": "none",
+      "v2_unit": "none",
+      "new_name": "order_id",
+      "dual_write": false
+    },
+    {
+      "name": "refund_id",
+      "label": "退款单号",
+      "semantic_changed": false,
+      "v1_unit": "none",
+      "v2_unit": "none",
+      "new_name": "refund_id",
+      "dual_write": false
+    },
+    {
+      "name": "currency",
+      "label": "币种（CNY）",
+      "semantic_changed": false,
+      "v1_unit": "none",
+      "v2_unit": "none",
+      "new_name": "currency",
+      "dual_write": false
+    },
+    {
+      "name": "status",
+      "label": "订单/退款状态",
+      "semantic_changed": false,
+      "v1_unit": "none",
+      "v2_unit": "none",
+      "new_name": "status",
+      "dual_write": false
+    },
+    {
+      "name": "created_at",
+      "label": "创建时间戳",
+      "semantic_changed": false,
+      "v1_unit": "none",
+      "v2_unit": "none",
+      "new_name": "created_at",
+      "dual_write": false
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "anchors": [
+    {
+      "key": "example-3-caller-order-legacy",
+      "caller": "caller-order-legacy",
+      "label": "老订单中台（示例三：3 次跨版本调用）",
+      "field": "amount",
+      "cross_call_count": 3,
+      "representative_ref": "ORD-G1-001",
+      "raw_literal": 10000,
+      "served_unit": "fen",
+      "caller_unit": "yuan",
+      "true_yuan": 100,
+      "booked_yuan": 10000,
+      "group_true_yuan": 450.5,
+      "group_booked_yuan": 45050,
+      "money_factor": 100,
+      "money_deviation_pct": 9900
+    },
+    {
+      "key": "example-10-caller-pay-new",
+      "caller": "caller-pay-new",
+      "label": "新支付网关（示例十：10 次跨版本调用）",
+      "field": "amount",
+      "cross_call_count": 10,
+      "representative_ref": "ORD-G2-001",
+      "raw_literal": 100,
+      "served_unit": "yuan",
+      "caller_unit": "fen",
+      "true_yuan": 100,
+      "booked_yuan": 1,
+      "group_true_yuan": 1200,
+      "group_booked_yuan": 12,
+      "money_factor": 0.01,
+      "money_deviation_pct": -99
+    }
+  ],
+  "cells": [
+    {
+      "caller": "caller-order-legacy",
+      "field": "amount",
+      "log_rows": 50,
+      "same_version_calls": 47,
+      "audit_error_count": 3,
+      "audit_distinct_refs": 2,
+      "dedup_matched": true,
+      "recon_error_count": 2,
+      "delta": 1,
+      "count_deviation_pct": 50,
+      "share_gap_pp": 2,
+      "replay_booked_yuan": 45050,
+      "replay_true_yuan": 450.5,
+      "ledger_settled_yuan": 350.5,
+      "money_factor": 100,
+      "money_deviation_pct": 9900,
+      "matched": false
+    },
+    {
+      "caller": "caller-order-legacy",
+      "field": "refund_amount",
+      "log_rows": 13,
+      "same_version_calls": 12,
+      "audit_error_count": 1,
+      "audit_distinct_refs": 1,
+      "dedup_matched": true,
+      "recon_error_count": 1,
+      "delta": 0,
+      "count_deviation_pct": 0,
+      "share_gap_pp": 0,
+      "replay_booked_yuan": 5000,
+      "replay_true_yuan": 50,
+      "ledger_settled_yuan": 50,
+      "money_factor": 100,
+      "money_deviation_pct": 9900,
+      "matched": true
+    },
+    {
+      "caller": "caller-pay-new",
+      "field": "amount",
+      "log_rows": 130,
+      "same_version_calls": 120,
+      "audit_error_count": 10,
+      "audit_distinct_refs": 10,
+      "dedup_matched": true,
+      "recon_error_count": 10,
+      "delta": 0,
+      "count_deviation_pct": 0,
+      "share_gap_pp": 0,
+      "replay_booked_yuan": 12,
+      "replay_true_yuan": 1200,
+      "ledger_settled_yuan": 1200,
+      "money_factor": 0.01,
+      "money_deviation_pct": -99,
+      "matched": true
+    },
+    {
+      "caller": "caller-pay-new",
+      "field": "refund_amount",
+      "log_rows": 34,
+      "same_version_calls": 30,
+      "audit_error_count": 4,
+      "audit_distinct_refs": 4,
+      "dedup_matched": true,
+      "recon_error_count": 4,
+      "delta": 0,
+      "count_deviation_pct": 0,
+      "share_gap_pp": 0,
+      "replay_booked_yuan": 3.2,
+      "replay_true_yuan": 319.75,
+      "ledger_settled_yuan": 319.75,
+      "money_factor": 0.01,
+      "money_deviation_pct": -99,
+      "matched": true
+    },
+    {
+      "caller": "caller-ops-gateway",
+      "field": "amount",
+      "log_rows": 96,
+      "same_version_calls": 80,
+      "audit_error_count": 16,
+      "audit_distinct_refs": 16,
+      "dedup_matched": true,
+      "recon_error_count": 16,
+      "delta": 0,
+      "count_deviation_pct": 0,
+      "share_gap_pp": 0,
+      "replay_booked_yuan": 253774,
+      "replay_true_yuan": 2537.74,
+      "ledger_settled_yuan": 2537.74,
+      "money_factor": 100,
+      "money_deviation_pct": 9900,
+      "matched": true
+    },
+    {
+      "caller": "caller-ops-gateway",
+      "field": "refund_amount",
+      "log_rows": 26,
+      "same_version_calls": 20,
+      "audit_error_count": 6,
+      "audit_distinct_refs": 5,
+      "dedup_matched": true,
+      "recon_error_count": 5,
+      "delta": 1,
+      "count_deviation_pct": 20,
+      "share_gap_pp": 3.8,
+      "replay_booked_yuan": 24149,
+      "replay_true_yuan": 241.49,
+      "ledger_settled_yuan": 211.49,
+      "money_factor": 100,
+      "money_deviation_pct": 9900,
+      "matched": false
+    },
+    {
+      "caller": "caller-dw-sync",
+      "field": "amount",
+      "log_rows": 224,
+      "same_version_calls": 200,
+      "audit_error_count": 24,
+      "audit_distinct_refs": 22,
+      "dedup_matched": true,
+      "recon_error_count": 22,
+      "delta": 2,
+      "count_deviation_pct": 9.1,
+      "share_gap_pp": 0.9,
+      "replay_booked_yuan": 33.05,
+      "replay_true_yuan": 3303.55,
+      "ledger_settled_yuan": 3139.42,
+      "money_factor": 0.01,
+      "money_deviation_pct": -99,
+      "matched": false
+    },
+    {
+      "caller": "caller-dw-sync",
+      "field": "refund_amount",
+      "log_rows": 48,
+      "same_version_calls": 40,
+      "audit_error_count": 8,
+      "audit_distinct_refs": 8,
+      "dedup_matched": true,
+      "recon_error_count": 8,
+      "delta": 0,
+      "count_deviation_pct": 0,
+      "share_gap_pp": 0,
+      "replay_booked_yuan": 7.93,
+      "replay_true_yuan": 792.31,
+      "ledger_settled_yuan": 792.31,
+      "money_factor": 0.01,
+      "money_deviation_pct": -99,
+      "matched": true
+    }
+  ],
+  "discrepancies": [
+    {
+      "caller": "caller-order-legacy",
+      "field": "amount",
+      "audit_error_count": 3,
+      "recon_error_count": 2,
+      "delta": 1,
+      "count_deviation_pct": 50,
+      "share_gap_pp": 2,
+      "reason": "日志按 HTTP 调用/尝试计数：ORD-G1-001 的两次重试各产生一条跨版本错误（3 条）；台账按业务单号去重，同一订单只立 1 条差异（2 条）。"
+    },
+    {
+      "caller": "caller-ops-gateway",
+      "field": "refund_amount",
+      "audit_error_count": 6,
+      "recon_error_count": 5,
+      "delta": 1,
+      "count_deviation_pct": 20,
+      "share_gap_pp": 3.8,
+      "reason": "退款 RFD-G3-001 遇 504 后重试一次，日志有 2 条跨版本调用（合计 6 条）；对账台账按退款单号只记 1 条（合计 5 条）。"
+    },
+    {
+      "caller": "caller-dw-sync",
+      "field": "amount",
+      "audit_error_count": 24,
+      "recon_error_count": 22,
+      "delta": 2,
+      "count_deviation_pct": 9.1,
+      "share_gap_pp": 0.9,
+      "reason": "数仓批量分页 at-least-once 投递：ORD-G4-007、ORD-G4-015 在相邻页重复出现，日志 24 行；台账按订单号去重为 22 条。"
+    }
+  ],
+  "dual_write": [
+    {
+      "field": "amount",
+      "label": "订单金额（应付/交易金额）",
+      "canonical_true_fen": 10000,
+      "buggy_v2_same_name_fen_under_old_name": {
+        "amount": 10000
+      },
+      "hard_renamed_only_new_key": {
+        "amount_fen": 10000
+      },
+      "dual_write_transition": {
+        "amount": 100,
+        "amount_fen": 10000
+      },
+      "dual_write_invariant_ok": true,
+      "old_caller_reads_legacy_name": {
+        "interpreted_unit": "yuan",
+        "name": "amount",
+        "ok": true,
+        "value_yuan": 100
+      },
+      "new_caller_reads_new_name": {
+        "interpreted_unit": "fen",
+        "name": "amount_fen",
+        "ok": true,
+        "value_fen": 10000
+      }
+    },
+    {
+      "field": "refund_amount",
+      "label": "退款金额",
+      "canonical_true_fen": 5000,
+      "buggy_v2_same_name_fen_under_old_name": {
+        "refund_amount": 5000
+      },
+      "hard_renamed_only_new_key": {
+        "refund_amount_fen": 5000
+      },
+      "dual_write_transition": {
+        "refund_amount": 50,
+        "refund_amount_fen": 5000
+      },
+      "dual_write_invariant_ok": true,
+      "old_caller_reads_legacy_name": {
+        "interpreted_unit": "yuan",
+        "name": "refund_amount",
+        "ok": true,
+        "value_yuan": 50
+      },
+      "new_caller_reads_new_name": {
+        "interpreted_unit": "fen",
+        "name": "refund_amount_fen",
+        "ok": true,
+        "value_fen": 5000
+      }
+    }
+  ],
+  "ledger_source": "支付结算对账台账（结算系统独立导出，按业务单号去重；与网关调用日志不是同一套计数口径）",
+  "parameters": {
+    "changed_fields_catalog_count": 2,
+    "dual_write_set": [
+      "amount",
+      "refund_amount"
+    ],
+    "dual_write_set_cardinality": 2,
+    "example_cross_counts": [
+      3,
+      10
+    ],
+    "semantic_changed_field_count": 2
+  },
+  "scenario_id": "amount-unit-dualwrite-20261203",
+  "theorem": {
+    "total_observations": 621,
+    "cross_calls": 72,
+    "wrong_events": 72,
+    "same_version_errors": 0,
+    "zero_amount_cross": 0,
+    "error_count_equals_cross_calls": true
+  }
+}
