@@ -7,6 +7,7 @@ import (
 	"time"
 
 	"gosvc/internal/model"
+	"gosvc/internal/rl"
 )
 
 // Chain 按声明顺序由外到内包装。
@@ -97,6 +98,34 @@ func RateLimit(perSec int) model.Middleware {
 			}
 			mu.Unlock()
 			if !allowed {
+				c.Abort(429)
+				return
+			}
+			next(c)
+		}
+	}
+}
+
+// WeightedRateLimit 按下游调用额度限速：每请求扣取 weightOf(c) 个额度，
+// 额度不足或单请求重量超桶时返回 429。capacity 是下游依赖的调用容量（次/秒）。
+// weightOf 由路由侧按批量接口的放大系数 W=B×f 给出，返回值必须为正。
+func WeightedRateLimit(capacity int, weightOf func(*model.Ctx) int) model.Middleware {
+	buckets := map[string]*rl.Limiter{}
+	var mu sync.Mutex
+	return func(next model.Handler) model.Handler {
+		return func(c *model.Ctx) {
+			key := c.Req.Tenant
+			mu.Lock()
+			b, ok := buckets[key]
+			if !ok {
+				b = rl.New(float64(capacity), float64(capacity), time.Now)
+				buckets[key] = b
+			}
+			weight := weightOf(c)
+			allowed, err := b.Allow(weight)
+			mu.Unlock()
+			if err != nil || !allowed {
+				// 单请求放大系数超过容量，或当前额度不足：一律 429，下游不会被调用。
 				c.Abort(429)
 				return
 			}
