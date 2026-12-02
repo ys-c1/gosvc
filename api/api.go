@@ -3,8 +3,11 @@ package api
 
 import (
 	"fmt"
+	"io"
 
 	"gosvc/internal/idem"
+	"gosvc/internal/logx"
+	"gosvc/internal/mask"
 	"gosvc/internal/model"
 	"gosvc/internal/mw"
 	"gosvc/internal/router"
@@ -23,9 +26,10 @@ type (
 
 // Options 是所有可调参数的唯一入口。
 type Options struct {
-	RatePerSec int           // 每租户每秒许可请求数，默认 10
-	IdemTTL    int           // 幂等键存活秒数，默认 60
+	RatePerSec int               // 每租户每秒许可请求数，默认 10
+	IdemTTL    int               // 幂等键存活秒数，默认 60
 	Tokens     map[string]string // token -> tenant
+	LogSink    io.Writer         // 请求日志落盘处；nil 不打请求日志。落盘前按 mask 包字段集合脱敏
 }
 
 // DefaultOptions 返回默认参数。
@@ -51,6 +55,7 @@ type App struct {
 	Router *Router
 	Idem   *Store
 	Opt    Options
+	log    *logx.Logger
 }
 
 // New 建应用。
@@ -58,7 +63,11 @@ func New(opt Options) (*App, error) {
 	if err := opt.validate(); err != nil {
 		return nil, err
 	}
-	return &App{Router: router.New(), Idem: idem.New(seconds(opt.IdemTTL)), Opt: opt}, nil
+	a := &App{Router: router.New(), Idem: idem.New(seconds(opt.IdemTTL)), Opt: opt}
+	if opt.LogSink != nil {
+		a.log = logx.New(opt.LogSink)
+	}
+	return a, nil
 }
 
 // Serve 跑一次请求：匹配路由、过中间件链、写回响应。
@@ -74,12 +83,16 @@ func (a *App) Serve(req *Req) *Resp {
 		req.Vars[k] = v
 	}
 	c := model.NewCtx(req)
-	chain := mw.Chain(h,
-		mw.Recover(),
-		mw.RequestID(),
+	mws := []model.Middleware{mw.Recover(), mw.RequestID()}
+	if a.log != nil {
+		// 整改点：落盘前按 mask 包的字段集合脱敏；业务处理仍用原值。
+		mws = append(mws, a.log.Middleware(mask.Apply))
+	}
+	mws = append(mws,
 		mw.TenantAuth(a.Opt.Tokens),
 		mw.RateLimit(a.Opt.RatePerSec),
 	)
+	chain := mw.Chain(h, mws...)
 	chain(c)
 	return c.Resp
 }
