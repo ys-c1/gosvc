@@ -1,0 +1,52 @@
+{
+  "scenario_id": "gosvc-idem-double-submit-v1",
+  "title": "连点两次提交：时间戳幂等键必然失效与业务单号去重对账",
+  "seed": 20261206,
+  "tenant": "acme",
+  "token": "t-demo",
+  "idem_ttl_seconds": 60,
+  "base_time_utc": "2026-12-06T10:00:00Z",
+  "timestamp_precision_ms": 1,
+  "coarse_precision_ms": 1000,
+  "customers_per_group": 1000,
+  "anchor_interval_ms": [200, 5000],
+  "groups": [
+    {
+      "id": "g1-fast-200ms",
+      "code": "G1",
+      "label": "快速连点（题面示例间隔 200ms，亚秒）",
+      "customers": 1000,
+      "anchor": true,
+      "interval": { "kind": "fixed", "delta_ms": 200 }
+    },
+    {
+      "id": "g2-subsecond-uniform",
+      "code": "G2",
+      "label": "亚秒间隔均匀分布（100–900ms，公式 Q=0.50）",
+      "customers": 1000,
+      "interval": { "kind": "uniform", "min_ms": 100, "max_ms": 900 }
+    },
+    {
+      "id": "g3-slow-5s",
+      "code": "G3",
+      "label": "慢速第二次点击（题面示例间隔 5000ms，远超粒度与 TTL 内）",
+      "customers": 1000,
+      "anchor": true,
+      "interval": { "kind": "fixed", "delta_ms": 5000 }
+    },
+    {
+      "id": "g4-realistic-mixture",
+      "code": "G4",
+      "label": "真实连点间隔混合分布（55% 快 120–400ms / 30% 中 400–1500ms / 15% 慢 1.5–8s）",
+      "customers": 1000,
+      "interval": {
+        "kind": "mixture",
+        "components": [
+          { "weight": 0.55, "kind": "uniform", "min_ms": 120, "max_ms": 400 },
+          { "weight": 0.30, "kind": "uniform", "min_ms": 400, "max_ms": 1500 },
+          { "weight": 0.15, "kind": "uniform", "min_ms": 1500, "max_ms": 8000 }
+        ]
+      }
+    }
+  ]
+}

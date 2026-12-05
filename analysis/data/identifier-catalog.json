@@ -1,0 +1,78 @@
+{
+  "cardinality_identity": "规则数 == 可用业务唯一标识数 == 4",
+  "identifier_count": 4,
+  "identifiers": [
+    {
+      "id": "order_no",
+      "name": "业务订单号（order_no）",
+      "kind": "server_issued",
+      "source": "服务端发号器在取号接口分配，形如 NO-20261206-G1-0001，全局唯一、趋势递增",
+      "available_before": "第一次提交之前：前端先调 POST /orders/numbers 取号，同一结算会话内复用这一个号",
+      "extra_round_trips": 1,
+      "key_prefix": "biz:order_no",
+      "risk": "若前端每次点击都重新取号、或不等取号返回就提交，两次点击仍会拿到不同单号；取号接口宜按结算会话/购物车幂等。"
+    },
+    {
+      "id": "submit_token",
+      "name": "客户端提交令牌（Idempotency-Key / UUID）",
+      "kind": "client_generated",
+      "source": "前端进入结算页时用 UUIDv4 生成一次，随提交请求头 Idempotency-Key 或字段携带",
+      "available_before": "结算页渲染时即生成，早于任何一次点击",
+      "extra_round_trips": 0,
+      "key_prefix": "biz:submit_token",
+      "risk": "刷新页面、新开标签页、换设备或代码重新生成令牌都会让两次提交的键不同；服务端须按 租户+客户+令牌 存 TTL。"
+    },
+    {
+      "id": "content_fingerprint",
+      "name": "客户+订单内容指纹（自然键）",
+      "kind": "derived_natural",
+      "source": "服务端对规范化订单内容（商品行、数量、规格、地址、优惠）求 sha256，再以客户域限定",
+      "available_before": "服务端收到提交体即可派生，不依赖前端任何额外动作",
+      "extra_round_trips": 0,
+      "key_prefix": "biz:content_fp",
+      "risk": "同一客户在去重窗口内合法下两笔内容完全相同的订单会被误并；必须配时间窗，指纹不得含时间戳/随机字段，必要时与提交令牌联用。"
+    },
+    {
+      "id": "cart_id",
+      "name": "购物车/结算草稿号（cart_id）",
+      "kind": "business_entity",
+      "source": "加购或创建结算草稿时由服务端分配的购物车/结算单 ID",
+      "available_before": "用户进入结算、点击提交之前购物车已经存在",
+      "extra_round_trips": 0,
+      "key_prefix": "biz:cart",
+      "risk": "购物车合并、一车多单、提交成功后清车与超时重试的时序需要显式定义；最适合购物车结算主流程。"
+    }
+  ],
+  "rule_count": 4,
+  "rule_sources": [
+    {
+      "id": "rule-order-no",
+      "label": "业务键规则 R：业务订单号（order_no）",
+      "kind": "business_rule",
+      "rule_id": "order_no",
+      "extra_round_trips": 1
+    },
+    {
+      "id": "rule-submit-token",
+      "label": "业务键规则 R：客户端提交令牌（Idempotency-Key / UUID）",
+      "kind": "business_rule",
+      "rule_id": "submit_token",
+      "extra_round_trips": 0
+    },
+    {
+      "id": "rule-content-fingerprint",
+      "label": "业务键规则 R：客户+订单内容指纹（自然键）",
+      "kind": "business_rule",
+      "rule_id": "content_fingerprint",
+      "extra_round_trips": 0
+    },
+    {
+      "id": "rule-cart-id",
+      "label": "业务键规则 R：购物车/结算草稿号（cart_id）",
+      "kind": "business_rule",
+      "rule_id": "cart_id",
+      "extra_round_trips": 0
+    }
+  ],
+  "scenario_id": "gosvc-idem-double-submit-v1"
+}
