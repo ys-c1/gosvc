@@ -1,1 +1,6 @@
 build/
+
+# 基准实测的大体积产物（可由 bench/run_all.py 重新生成）
+artifacts/bench/*.db
+artifacts/bench/*.db-journal
+artifacts/bench/*.log
