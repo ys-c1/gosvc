@@ -9,9 +9,12 @@
 - `internal/idem/` 带 TTL 的幂等表
 - `internal/tx/` 顺序执行、逆序补偿
 - `internal/health/` 健康聚合与排空
+- `internal/report/` 软删除标记统计口径核对：确定性数据集、旧/统一两套计数执行器、12 张对外报表目录、月报冻结快照
 - `cmd/gosvc/` 命令行演示
+- `cmd/reportcheck/` 输出口径核对 Markdown 报告
 
 ```
 make test
 go run ./cmd/gosvc demo
+go run ./cmd/reportcheck -out artifacts/report-reconciliation.md
 ```
