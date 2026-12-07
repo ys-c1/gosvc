@@ -3,6 +3,7 @@ package api
 
 import (
 	"fmt"
+	"strings"
 
 	"gosvc/internal/idem"
 	"gosvc/internal/model"
@@ -23,8 +24,8 @@ type (
 
 // Options 是所有可调参数的唯一入口。
 type Options struct {
-	RatePerSec int           // 每租户每秒许可请求数，默认 10
-	IdemTTL    int           // 幂等键存活秒数，默认 60
+	RatePerSec int               // 每租户每秒许可请求数，默认 10
+	IdemTTL    int               // 幂等键存活秒数，默认 60
 	Tokens     map[string]string // token -> tenant
 }
 
@@ -63,7 +64,12 @@ func New(opt Options) (*App, error) {
 
 // Serve 跑一次请求：匹配路由、过中间件链、写回响应。
 func (a *App) Serve(req *Req) *Resp {
-	h, vars, ok := a.Router.Match(req.Method, req.Path)
+	// 路由只按 path 匹配；query string 保留在 req.Path 上供处理器解析。
+	routePath := req.Path
+	if i := strings.IndexByte(routePath, '?'); i >= 0 {
+		routePath = routePath[:i]
+	}
+	h, vars, ok := a.Router.Match(req.Method, routePath)
 	if !ok {
 		return &Resp{Code: 404, Body: []byte("no route")}
 	}

@@ -9,6 +9,9 @@ import (
 
 // Event 是一条审计事件。
 type Event struct {
+	// Kind 是记录分级（security/financial/operation）；
+	// 留空时由落地侧按 operation 处理。
+	Kind   Kind
 	Actor  string
 	Action string
 	Target string
@@ -73,7 +76,7 @@ func MaskFields(e Event, fields []string) Event {
 	if len(e.Extra) == 0 {
 		return e
 	}
-	cp := Event{Actor: e.Actor, Action: e.Action, Target: e.Target, Extra: map[string]string{}}
+	cp := Event{Kind: e.Kind, Actor: e.Actor, Action: e.Action, Target: e.Target, Extra: map[string]string{}}
 	for k, v := range e.Extra {
 		cp.Extra[k] = v
 	}
